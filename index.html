@@ -389,13 +389,13 @@ img[src*="images.unsplash"].ld{animation:none;background:none}
 
 /* landing: moving photo mosaic + glass */
 .land{position:relative;overflow:hidden;isolation:isolate;background:#170904}
-.mosaic{position:absolute;inset:-40px -30px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;z-index:-2;transform:rotate(-8deg) scale(1.12);opacity:.62}
+.mosaic{position:absolute;inset:-40px -30px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;z-index:-2;transform:rotate(-8deg) scale(1.12);opacity:.95}
 .mcol{display:flex;flex-direction:column;gap:10px;animation:mup 46s linear infinite}
 .mcol.m1{animation-duration:58s;animation-direction:reverse;margin-top:-80px}
 .mcol.m2{animation-duration:52s}
 .mcol img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
 @keyframes mup{to{transform:translateY(-50%)}}
-.land:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(110% 60% at 50% 18%,rgba(42,18,9,.35),rgba(23,9,4,.88) 58%,#170904 88%),linear-gradient(180deg,rgba(23,9,4,.2),rgba(23,9,4,.95) 70%)}
+.land:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 40% at 50% 22%,rgba(23,9,4,.55),transparent 70%),linear-gradient(180deg,rgba(23,9,4,.3) 0%,rgba(23,9,4,.5) 32%,rgba(23,9,4,.72) 58%,rgba(23,9,4,.82) 100%)}
 .orb{position:absolute;border-radius:50%;filter:blur(60px);z-index:-1;pointer-events:none;animation:drift 9s ease-in-out infinite alternate}
 .orb.o1{width:260px;height:260px;background:#e8562a;opacity:.45;top:-60px;inset-inline-end:-80px}
 .orb.o2{width:220px;height:220px;background:#ffc845;opacity:.22;bottom:12%;inset-inline-start:-90px;animation-delay:-4s}
@@ -404,7 +404,7 @@ img[src*="images.unsplash"].ld{animation:none;background:none}
 @keyframes float{50%{transform:translateY(-8px)}}
 .land .wm{background:linear-gradient(90deg,#fff 20%,#ffd7a8 45%,#fff 70%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 4.5s linear infinite}
 @keyframes sheen{to{background-position:-250% 0}}
-.role{position:relative;overflow:hidden;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 34px -20px rgba(0,0,0,.8);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+.role{position:relative;overflow:hidden;background:rgba(30,12,5,.42);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 34px -20px rgba(0,0,0,.8);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
 .role:nth-child(2){animation-delay:.08s}.role:nth-child(3){animation-delay:.16s}.role:nth-child(4){animation-delay:.24s}
 .role:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);animation:glint 5s ease-in-out infinite}
 .role:nth-child(2):after{animation-delay:.6s}.role:nth-child(3):after{animation-delay:1.2s}.role:nth-child(4):after{animation-delay:1.8s}
