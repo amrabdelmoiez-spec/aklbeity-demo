@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#2a1209"><title>أكل بيتي - Akl Beity</title>
+<meta name="description" content="أكل بيتي: أكل بيتي من مطابخ حواليك ووصفات خطوة بخطوة">
+<link rel="icon" href="img/emblem.png"><link rel="apple-touch-icon" href="img/emblem.png">
+<link rel="preload" href="fonts/cairo-arabic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Cairo;font-weight:400;font-display:swap;src:url(fonts/cairo-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:400;font-display:swap;src:url(fonts/cairo-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-weight:600;font-display:swap;src:url(fonts/cairo-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:600;font-display:swap;src:url(fonts/cairo-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-weight:800;font-display:swap;src:url(fonts/cairo-arabic-800-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:800;font-display:swap;src:url(fonts/cairo-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-weight:900;font-display:swap;src:url(fonts/cairo-arabic-900-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:900;font-display:swap;src:url(fonts/cairo-latin-900-normal.woff2) format('woff2')}
+:root{--night:#2a1209;--night2:#41200f;--g:#1f8a50;--g2:#2fae66;--o:#e8562a;--o2:#ff8a3d;--lime:#ffc845;--bg:#fbf4ec;--card:#fff;--ink:#2b160c;--mut:#8a7266;--line:#f0e4d8;--r:22px;--sh:0 10px 30px -12px rgba(120,48,18,.28);--osh:0 12px 28px -10px rgba(232,86,42,.55)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}
+body{overscroll-behavior:none}
+button{font-family:inherit;border:0;background:none;color:inherit;cursor:pointer;font-size:inherit}
+input,textarea,select{font-family:inherit;font-size:15px;color:var(--ink)}
+img{display:block}
+svg{width:20px;height:20px;flex:none}
+.num,bdi{font-variant-numeric:tabular-nums}
+#app{max-width:480px;margin:0 auto;min-height:100vh;position:relative;background:var(--bg);overflow-x:hidden}
+.scr{padding:0 16px 110px}
+.ic{width:28px;height:28px;object-fit:contain;flex:none}
+.ic.s{width:22px;height:22px}.ic.l{width:40px;height:40px}.ic.xl{width:56px;height:56px}
+/* top */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:14px 16px 10px;background:linear-gradient(180deg,var(--bg) 70%,rgba(251,244,236,0))}
+.top.dark{background:var(--night);color:#fff}
+.top h1{font-size:18px;font-weight:800;flex:1;line-height:1.2}
+.top small{display:block;font-size:12px;font-weight:600;color:var(--mut)}
+.top.dark small{color:#e9c4a8}
+.ibtn{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#fff;box-shadow:0 4px 14px -6px rgba(58,22,10,.25);flex:none;position:relative}
+.top.dark .ibtn{background:rgba(255,255,255,.1);box-shadow:none;color:#fff}
+.dot{position:absolute;top:8px;inset-inline-end:9px;width:8px;height:8px;border-radius:50%;background:var(--o);box-shadow:0 0 0 2px #fff}
+.avatar{width:42px;height:42px;border-radius:14px;object-fit:cover;flex:none}
+/* hero */
+.hero{position:relative;border-radius:26px;overflow:hidden;min-height:178px;color:#fff;box-shadow:var(--sh);margin-top:6px}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(58,22,10,.15),rgba(58,22,10,.92) 78%)}
+[dir=ltr] .hero:after{background:linear-gradient(160deg,rgba(58,22,10,.15),rgba(58,22,10,.92) 78%)}
+.hero .in{position:relative;z-index:2;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;min-height:178px}
+.hero h2{font-size:22px;font-weight:800;line-height:1.25}
+.hero p{font-size:13px;color:#f7dcc8;margin-top:4px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);color:#fff;width:max-content}
+.chip.o{background:var(--o);box-shadow:var(--osh)}
+.chip.g{background:#e3f5ea;color:var(--g)}
+.chip.w{background:#fff;color:var(--ink)}
+.chip.r{background:#fde8e6;color:#c0392b}
+.chip.y{background:#fff3dc;color:#b86400}
+.chip.b{background:#e6eefc;color:#2456c7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 20px;border-radius:16px;font-weight:800;font-size:15px;background:linear-gradient(135deg,var(--o),#ff8a3d);color:#fff;box-shadow:var(--osh);width:100%;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.g{background:linear-gradient(135deg,var(--g),var(--g2));box-shadow:var(--sh)}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 4px 14px -6px rgba(58,22,10,.2)}
+.btn.line{background:transparent;color:var(--g);border:1.5px solid #f1cdb6;box-shadow:none}
+.btn.red{background:#fdecea;color:#c0392b;box-shadow:none}
+.btn.sm{height:40px;font-size:13px;border-radius:12px;padding:0 14px;width:auto}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sec{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}
+.sec h3{font-size:17px;font-weight:800}
+.sec button{font-size:13px;font-weight:700;color:var(--o)}
+.card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:0 8px 24px -16px rgba(58,22,10,.35)}
+.mut{color:var(--mut);font-size:13px}
+.b{font-weight:800}
+/* quick order card */
+.quick{position:relative;overflow:hidden;border-radius:24px;padding:18px;background:linear-gradient(135deg,var(--g) 0%,var(--night) 100%);color:#fff;box-shadow:var(--sh);display:flex;gap:14px;align-items:center;margin-top:14px}
+.quick .ph{width:86px;height:86px;border-radius:20px;object-fit:cover;flex:none;box-shadow:0 10px 22px -8px rgba(0,0,0,.5)}
+.quick h4{font-size:17px;font-weight:800}
+.quick p{font-size:12.5px;color:#f7dcc8;margin:2px 0 10px}
+.quick:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(232,86,42,.45),transparent 70%);inset-inline-end:-60px;top:-70px}
+/* kpi */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kpi{background:#fff;border-radius:20px;padding:14px;box-shadow:0 8px 22px -16px rgba(58,22,10,.4);position:relative;overflow:hidden}
+.kpi .v{font-size:23px;font-weight:800;margin-top:6px;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--mut);font-weight:600}
+.kpi .t{font-size:11.5px;font-weight:700;color:var(--g2)}
+.kpi.dk{background:linear-gradient(135deg,var(--night2),var(--night));color:#fff}
+.kpi.dk .l{color:#e9c4a8}
+.kpi.or{background:linear-gradient(135deg,var(--o),#ff9a50);color:#fff}
+.kpi.or .l,.kpi.or .t{color:#fff3e6}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:700;text-align:center}
+.cat .ph{width:100%;aspect-ratio:1;border-radius:20px;overflow:hidden;position:relative;box-shadow:0 8px 18px -10px rgba(58,22,10,.45);background:#f3e4d6}
+.cat .ph img{width:100%;height:100%;object-fit:cover}
+.cat.on .ph{outline:3px solid var(--o);outline-offset:2px}
+.hscroll{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px 8px;scroll-snap-type:x mandatory}
+.hscroll::-webkit-scrollbar{display:none}
+/* store cards */
+.store{display:flex;gap:12px;align-items:center;background:#fff;border-radius:22px;padding:10px;box-shadow:0 8px 22px -16px rgba(58,22,10,.4);margin-bottom:10px;width:100%;text-align:start}
+.store .ph{width:84px;height:84px;border-radius:18px;object-fit:cover;flex:none}
+.store h4{font-size:15px;font-weight:800}
+.store .meta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;font-size:12px;color:var(--mut);font-weight:600}
+.store .meta span{display:inline-flex;align-items:center;gap:4px}
+.store .meta .ic{width:16px;height:16px}
+.badge{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:#e3f5ea;color:var(--g)}
+.badge.o{background:#fff0e3;color:#d2600c}
+.badge.r{background:#fde8e6;color:#c0392b}
+.badge.gr{background:#f3ece6;color:#8a7266}
+.badge.b{background:#e6eefc;color:#2456c7}
+.feat{min-width:250px;scroll-snap-align:start;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 10px 24px -16px rgba(58,22,10,.45);text-align:start}
+.feat .ph{height:118px;width:100%;object-fit:cover}
+.feat .in{padding:12px 14px}
+/* tabs */
+.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.tabs .bar{display:flex;justify-content:space-around;align-items:center;background:rgba(58,22,10,.96);backdrop-filter:blur(14px);border-radius:24px;padding:8px;box-shadow:0 18px 40px -14px rgba(58,22,10,.6)}
+.tab{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:700;color:#c99a80;padding:6px 8px;border-radius:16px;min-width:60px;transition:.2s}
+.tab .ic{width:24px;height:24px;filter:grayscale(.85) brightness(1.2);opacity:.75;transition:.2s}
+.tab.on{color:#fff;background:rgba(255,255,255,.1)}
+.tab.on .ic{filter:none;opacity:1;transform:translateY(-2px) scale(1.08)}
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(30,12,5,.55);z-index:50;animation:fade .2s}
+.sheet{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;max-height:90vh;overflow-y:auto;background:var(--bg);border-radius:28px 28px 0 0;z-index:51;padding:10px 18px calc(22px + env(safe-area-inset-bottom));animation:up .28s cubic-bezier(.2,.9,.3,1.1)}
+.sheet .grab{width:44px;height:5px;border-radius:9px;background:#e2cfc0;margin:2px auto 12px}
+.sheet h3{font-size:19px;font-weight:800;margin-bottom:4px}
+@keyframes up{from{transform:translate(-50%,100%)}to{transform:translate(-50%,0)}}
+@keyframes fade{from{opacity:0}}
+.field{display:block;margin-top:12px}
+.field span{font-size:12.5px;font-weight:700;color:var(--mut);display:block;margin-bottom:6px}
+.inp{width:100%;height:50px;border-radius:15px;border:1.5px solid var(--line);background:#fff;padding:0 14px;outline:none}
+textarea.inp{height:86px;padding:12px 14px;resize:none}
+.inp:focus{border-color:var(--o)}
+.opt{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px;margin-top:8px;width:100%;text-align:start}
+.opt.on{border-color:var(--o);background:#fff8f1}
+.opt .rd{width:20px;height:20px;border-radius:50%;border:2px solid #e0cfc1;margin-inline-start:auto;flex:none}
+.opt.on .rd{border:6px solid var(--o)}
+.list .li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list .li:last-child{border:0}
+.menu .li{width:100%;text-align:start;font-weight:700}
+/* toast */
+#toast{position:fixed;top:16px;left:50%;transform:translate(-50%,-120px);background:var(--night);color:#fff;padding:12px 18px;border-radius:16px;font-weight:700;font-size:14px;z-index:99;transition:transform .35s cubic-bezier(.2,.9,.3,1.2);display:flex;gap:8px;align-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);max-width:90%}
+#toast.show{transform:translate(-50%,0)}
+/* landing */
+.land{min-height:100vh;background:radial-gradient(120% 70% at 50% 0%,#7a2f12 0%,var(--night) 60%);color:#fff;padding:30px 20px 30px;display:flex;flex-direction:column}
+.land .logo{width:200px;margin:14px auto 0;background:#fff;border-radius:34px;padding:14px;box-shadow:0 20px 50px -14px rgba(232,86,42,.55)}
+.land h1{text-align:center;font-size:24px;font-weight:800;margin-top:20px}
+.land p.s{text-align:center;color:#e9c4a8;font-size:14px;margin-top:4px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.role{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;transition:.2s}
+.role:active{transform:scale(.97)}
+.role b{font-size:15px}
+.role small{font-size:11.5px;color:#e9c4a8;text-align:center;line-height:1.4}
+.langsw{display:flex;justify-content:space-between;align-items:center}
+.otp{display:flex;gap:10px;justify-content:center;margin-top:16px;direction:ltr}
+.otp input{width:58px;height:62px;border-radius:16px;border:1.5px solid var(--line);text-align:center;font-size:24px;font-weight:800;background:#fff;outline:none}
+.otp input:focus{border-color:var(--o)}
+/* onboarding */
+.onb{min-height:100vh;display:flex;flex-direction:column;background:var(--night);color:#fff}
+.onb .ph{height:58vh;position:relative;overflow:hidden;border-radius:0 0 40px 40px}
+.onb .ph img{width:100%;height:100%;object-fit:cover;animation:zoom 6s ease-out}
+.onb .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,var(--night))}
+@keyframes zoom{from{transform:scale(1.12)}}
+.onb .in{padding:20px 24px;flex:1;display:flex;flex-direction:column}
+.onb h2{font-size:26px;font-weight:800;line-height:1.3}
+.onb p{color:#e9c4a8;margin-top:8px;font-size:14.5px;line-height:1.7}
+.dots{display:flex;gap:6px;margin:18px 0}
+.dots i{width:8px;height:8px;border-radius:9px;background:#6b3a22;transition:.3s}
+.dots i.on{width:26px;background:var(--o)}
+/* products */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.prod{background:#fff;border-radius:22px;padding:12px;box-shadow:0 8px 22px -16px rgba(58,22,10,.4);display:flex;flex-direction:column;gap:6px;position:relative}
+.prod .pic{height:96px;border-radius:16px;background:radial-gradient(circle at 50% 40%,#fff4ea,#fde3d0);display:grid;place-items:center}
+.prod .pic .ic{width:64px;height:64px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.15))}
+.prod h5{font-size:13.5px;font-weight:800;line-height:1.3}
+.prod .p{font-weight:800;color:var(--g)}
+.add{width:34px;height:34px;border-radius:12px;background:var(--o);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:800;box-shadow:var(--osh)}
+.qty{display:flex;align-items:center;gap:8px;background:#f8efe6;border-radius:12px;padding:3px}
+.qty button{width:28px;height:28px;border-radius:9px;background:#fff;font-weight:800;font-size:16px}
+.qty b{min-width:16px;text-align:center}
+.cartbar{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:452px;z-index:29;animation:up2 .3s}
+@keyframes up2{from{transform:translate(-50%,40px);opacity:0}}
+.storehead{position:relative;height:210px;margin:0 -16px;overflow:hidden}
+.storehead img{width:100%;height:100%;object-fit:cover}
+.storehead:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,22,10,.3),rgba(58,22,10,.85))}
+.storehead .in{position:absolute;inset:auto 16px 16px;z-index:2;color:#fff}
+.storehead .back{position:absolute;top:14px;inset-inline-start:16px;z-index:3}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:-26px;position:relative;z-index:4}
+.stats3 div{background:#fff;border-radius:18px;padding:10px;text-align:center;box-shadow:var(--sh)}
+.stats3 b{display:block;font-size:15px}
+.stats3 small{font-size:11px;color:var(--mut);font-weight:600}
+/* map */
+.map{position:relative;border-radius:24px;overflow:hidden;height:250px;background:#f3ece2;box-shadow:var(--sh)}
+.map svg{width:100%;height:100%}
+.map .lbl{position:absolute;top:12px;inset-inline-start:12px;z-index:3}
+.eta{position:absolute;bottom:12px;inset-inline:12px;z-index:3;background:rgba(58,22,10,.92);color:#fff;border-radius:18px;padding:10px 14px;display:flex;align-items:center;gap:10px;backdrop-filter:blur(8px)}
+.eta .v{font-size:22px;font-weight:800;color:var(--lime)}
+.steps{position:relative;margin-top:6px}
+.step{display:flex;gap:12px;align-items:flex-start;padding:8px 0;position:relative}
+.step .bul{width:30px;height:30px;border-radius:50%;background:#f1e6dc;display:grid;place-items:center;flex:none;z-index:2;font-size:13px;font-weight:800;color:#b39a8c}
+.step.done .bul{background:var(--g2);color:#fff}
+.step.cur .bul{background:var(--o);color:#fff;box-shadow:0 0 0 6px rgba(232,86,42,.18);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(232,86,42,.05)}}
+.step:not(:last-child):before{content:"";position:absolute;top:38px;inset-inline-start:14px;width:2px;height:calc(100% - 30px);background:#efe2d6}
+.step.done:not(:last-child):before{background:var(--g2)}
+.step b{font-size:14px}
+.step p{font-size:12px;color:var(--mut)}
+/* driver/store offer */
+.offer{background:linear-gradient(160deg,var(--night2),var(--night));color:#fff;border-radius:26px;padding:18px;box-shadow:0 20px 40px -18px rgba(58,22,10,.8);position:relative;overflow:hidden}
+.ring{width:66px;height:66px;flex:none;position:relative}
+.ring svg{width:66px;height:66px;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:20px}
+.route2{display:flex;flex-direction:column;gap:10px;margin:14px 0;background:rgba(255,255,255,.06);border-radius:18px;padding:12px}
+.route2 .row span{font-size:13px}
+.pt{width:12px;height:12px;border-radius:50%;flex:none;border:3px solid var(--o)}
+.pt.h{border-color:var(--lime);background:var(--lime)}
+.toggle{width:54px;height:30px;border-radius:99px;background:#e0cfc1;position:relative;transition:.25s;flex:none}
+.toggle:after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.25s;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.toggle.on{background:var(--g2)}
+.toggle.on:after{inset-inline-start:27px}
+.online{display:flex;align-items:center;gap:12px;border-radius:22px;padding:14px 16px;background:#fff;box-shadow:0 8px 22px -16px rgba(58,22,10,.4)}
+.online.on{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff}
+.online.on .mut{color:#d7f2e2}
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.tbl th{text-align:start;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:1px solid var(--line);font-size:11.5px}
+.tbl td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border:0}
+/* bars chart */
+.bars{display:flex;align-items:flex-end;gap:8px;height:120px;margin-top:14px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.bars i{width:100%;border-radius:10px 10px 6px 6px;background:linear-gradient(180deg,var(--o2),var(--o));animation:grow .8s cubic-bezier(.2,.9,.3,1)}
+.bars i.g{background:linear-gradient(180deg,#4fd18a,var(--g2))}
+.bars small{font-size:10.5px;color:var(--mut);font-weight:700}
+@keyframes grow{from{height:0!important}}
+.prog{height:8px;background:#f1e6dc;border-radius:9px;overflow:hidden}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--o),var(--o2));border-radius:9px}
+/* chat */
+.chat{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.msg{max-width:82%;padding:11px 14px;border-radius:20px;font-size:14px;line-height:1.6;box-shadow:0 6px 16px -12px rgba(58,22,10,.5);animation:pop .25s}
+.msg.me{align-self:flex-start;background:var(--o);color:#fff;border-end-start-radius:6px}
+.msg.bot{align-self:flex-end;background:#fff;border-end-end-radius:6px}
+[dir=ltr] .msg.me{align-self:flex-end;border-radius:20px 20px 6px 20px}
+[dir=ltr] .msg.bot{align-self:flex-start;border-radius:20px 20px 20px 6px}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.composer{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:452px;display:flex;gap:8px;z-index:29}
+.composer .inp{border-radius:18px;box-shadow:var(--sh)}
+.sugg{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.sugg button{background:#fff;border:1.5px solid #f6cdb5;color:#c2410d;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:99px}
+.typing{display:flex;gap:4px;padding:14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#c9ad9c;animation:bl 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.2;transform:translateY(-3px)}}
+.seg{display:flex;background:#f3e8de;border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1;height:36px;border-radius:11px;font-weight:700;font-size:13px;color:var(--mut)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 4px 10px -6px rgba(0,0,0,.25)}
+.order{background:#fff;border-radius:22px;padding:14px;box-shadow:0 8px 22px -16px rgba(58,22,10,.4);margin-bottom:10px;width:100%;text-align:start;display:block}
+.stars{display:flex;gap:6px;justify-content:center;margin:12px 0}
+.stars button{font-size:34px;filter:grayscale(1);opacity:.35;transition:.2s}
+.stars button.on{filter:none;opacity:1;transform:scale(1.1)}
+.wallet{border-radius:26px;padding:20px;background:linear-gradient(135deg,var(--o) 0%,#ff9a50 55%,#ffc46b 100%);color:#fff;box-shadow:var(--osh);position:relative;overflow:hidden}
+.wallet:after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;border:30px solid rgba(255,255,255,.12);inset-inline-end:-70px;top:-80px}
+.wallet .v{font-size:32px;font-weight:800;margin:6px 0}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.mini button{background:#fff;border-radius:18px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:700;box-shadow:0 8px 22px -16px rgba(58,22,10,.4)}
+.empty{text-align:center;padding:40px 20px;color:var(--mut)}
+.empty .ic{width:80px;height:80px;margin:0 auto 10px}
+.fadein{animation:fade .3s}
+[dir=ltr] .hero img.bg{transform:scaleX(-1)}
+[dir=ltr] .flip{transform:scaleX(-1)}
+.prod .p{font-size:13px;white-space:nowrap}
+.prod .qty{gap:4px;padding:2px}.prod .qty button{width:26px;height:26px}
+.online.on .toggle.on{background:rgba(255,255,255,.35)}
+
+/* ---- Akl Beity extras ---- */
+.land{background:radial-gradient(120% 70% at 50% 0%,#7a2f12 0%,var(--night) 62%)}
+.land .logo{width:132px;margin:18px auto 0;background:none;padding:0;border-radius:32px;box-shadow:0 22px 50px -14px rgba(232,86,42,.75)}
+.land .wm{font-size:40px;font-weight:900;text-align:center;margin-top:14px;line-height:1.1;letter-spacing:-.5px}
+.land .wm small{display:block;font-size:13px;font-weight:800;letter-spacing:4px;color:var(--o2);margin-top:2px}
+.role .ic.xl{filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+h1,h2,h3,b,.b{letter-spacing:-.2px}
+.fchips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 6px}
+.fchips::-webkit-scrollbar{display:none}
+.fchip{flex:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:99px;background:#fff;font-weight:700;font-size:13px;color:var(--ink);box-shadow:0 6px 16px -12px rgba(58,22,10,.5);border:1.5px solid transparent}
+.fchip .ic{width:20px;height:20px}
+.fchip.on{background:var(--night);color:#fff}
+/* dish cards */
+.dish{min-width:186px;width:186px;scroll-snap-align:start;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 24px -16px rgba(58,22,10,.5);text-align:start;position:relative;display:flex;flex-direction:column}
+.dish .ph{height:150px;width:100%;object-fit:cover}
+.dish .in{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;flex:1}
+.dish h5{font-size:14px;font-weight:800;line-height:1.35}
+.dish .by{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mut);font-weight:700}
+.dish .by img{width:20px;height:20px;border-radius:7px;object-fit:cover}
+.dish .p{font-weight:800;color:var(--o);font-size:14px}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dgrid .dish{min-width:0;width:auto}
+.dgrid .dish .ph{height:140px}
+.fav{position:absolute;top:10px;inset-inline-end:10px;width:34px;height:34px;border-radius:12px;background:rgba(255,255,255,.88);backdrop-filter:blur(6px);display:grid;place-items:center;z-index:3;box-shadow:0 4px 12px -6px rgba(0,0,0,.3)}
+.fav .ic{width:20px;height:20px;filter:grayscale(1) opacity(.45)}
+.fav.on .ic{filter:none;animation:beat .35s}
+@keyframes beat{50%{transform:scale(1.3)}}
+.tagx{position:absolute;top:10px;inset-inline-start:10px;z-index:3}
+.rate{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800}
+.rate .ic{width:14px;height:14px}
+/* cooks */
+.cookc{min-width:150px;scroll-snap-align:start;background:#fff;border-radius:24px;padding:14px 12px;box-shadow:0 10px 24px -16px rgba(58,22,10,.5);text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.cookc img{width:72px;height:72px;border-radius:24px;object-fit:cover;box-shadow:0 8px 18px -10px rgba(58,22,10,.6)}
+.cookc b{font-size:14px}
+.verified{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;color:var(--g);background:#e3f5ea;padding:2px 8px;border-radius:99px}
+.verified .ic{width:14px;height:14px}
+/* recipes */
+.rcp{display:block;width:100%;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 24px -16px rgba(58,22,10,.5);text-align:start;margin-bottom:12px;position:relative}
+.rcp .ph{height:168px;width:100%;object-fit:cover}
+.rcp .in{padding:12px 14px}
+.rcp h4{font-size:16px;font-weight:800}
+.meta3{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:12px;color:var(--mut);font-weight:700}
+.meta3 span{display:inline-flex;align-items:center;gap:4px}
+.meta3 .ic{width:16px;height:16px}
+.rday{position:relative;border-radius:26px;overflow:hidden;min-height:170px;color:#fff;margin-top:6px;box-shadow:var(--sh);display:block;width:100%;text-align:start}
+.rday img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rday:after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(31,138,80,.05),rgba(20,60,34,.9) 80%)}
+[dir=ltr] .rday:after{background:linear-gradient(160deg,rgba(31,138,80,.05),rgba(20,60,34,.9) 80%)}
+[dir=ltr] .rday img,[dir=ltr] .plan img{transform:scaleX(-1)}
+.rday .in{position:relative;z-index:2;padding:16px;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end}
+.ings .li{gap:10px}
+.ings .ic{width:34px;height:34px}
+.ck{width:24px;height:24px;border-radius:8px;border:2px solid #e0cfc1;flex:none;display:grid;place-items:center;color:#fff;font-size:14px;font-weight:900;margin-inline-start:auto}
+.li.got .ck{background:var(--g2);border-color:var(--g2)}
+.li.got b{text-decoration:line-through;color:var(--mut)}
+.stp{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.stp:last-child{border:0}
+.stp i{width:30px;height:30px;border-radius:11px;background:#fff0e3;color:var(--o);font-style:normal;font-weight:900;display:grid;place-items:center;flex:none}
+.stp p{font-size:14px;line-height:1.75}
+.serv{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 6px 16px -12px rgba(58,22,10,.5)}
+.serv button{width:34px;height:34px;border-radius:11px;background:#fff0e3;color:var(--o);font-size:20px;font-weight:900}
+.serv b{min-width:22px;text-align:center;font-size:16px}
+/* cooking mode */
+.cm{min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,#5a2410,var(--night) 70%);color:#fff;padding:16px 18px 30px;display:flex;flex-direction:column}
+.cm .ph{height:200px;border-radius:26px;overflow:hidden;margin-top:12px;position:relative}
+.cm .ph img{width:100%;height:100%;object-fit:cover}
+.cm .num{font-size:13px;font-weight:800;color:var(--lime)}
+.cm h2{font-size:22px;line-height:1.6;font-weight:800;margin-top:6px}
+.cm .bigt{display:flex;align-items:center;gap:14px;margin-top:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:14px}
+.cm .bigt .v{font-size:34px;font-weight:900;color:var(--lime)}
+.cm .prog{background:rgba(255,255,255,.12);margin-top:14px}
+.ring.lg{width:84px;height:84px}.ring.lg svg{width:84px;height:84px}
+/* checkout / misc */
+.plan{position:relative;overflow:hidden;border-radius:24px;padding:18px;background:linear-gradient(135deg,#7a2f12 0%,var(--night) 100%);color:#fff;box-shadow:var(--sh);display:flex;gap:14px;align-items:center;margin-top:14px;width:100%;text-align:start}
+.plan img{width:92px;height:92px;border-radius:20px;object-fit:cover;flex:none;box-shadow:0 10px 22px -8px rgba(0,0,0,.5)}
+.plan h4{font-size:17px;font-weight:800}
+.plan p{font-size:12.5px;color:#f7dcc8;margin:2px 0 10px}
+.plan:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,69,.4),transparent 70%);inset-inline-end:-60px;top:-70px}
+.slots{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:10px}
+.slots button{flex:none;padding:8px 12px;border-radius:14px;background:#fff;border:1.5px solid var(--line);font-size:12.5px;font-weight:700;text-align:center;line-height:1.4}
+.slots button.on{border-color:var(--o);background:#fff8f1;color:var(--o)}
+.payg{display:grid;grid-template-columns:1fr;gap:0}
+.opt small{display:block;font-size:11.5px;color:var(--mut);font-weight:600}
+.coupon{display:flex;gap:8px;margin-top:10px}
+.coupon .inp{height:46px;text-transform:uppercase;direction:ltr;text-align:start}
+.coupon .btn{height:46px;width:auto;padding:0 18px}
+.sumc .between{margin-top:6px}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.sizes button{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:10px 6px;text-align:center;font-weight:800;font-size:13px;line-height:1.4}
+.sizes button small{display:block;color:var(--mut);font-weight:700;font-size:12px}
+.sizes button.on{border-color:var(--o);background:#fff8f1}
+.dhead{position:relative;height:270px;margin:0 -16px;overflow:hidden}
+.dhead img.bg{width:100%;height:100%;object-fit:cover}
+.dhead .back{position:absolute;top:14px;inset-inline-start:16px;z-index:3}
+.dhead .fav{top:14px;inset-inline-end:16px;width:42px;height:42px;border-radius:14px}
+.dsheet{background:var(--bg);border-radius:28px 28px 0 0;margin:-30px -16px 0;padding:18px 16px 0;position:relative;z-index:4}
+.cookrow{display:flex;align-items:center;gap:10px;background:#fff;border-radius:18px;padding:10px;box-shadow:0 8px 22px -16px rgba(58,22,10,.4);width:100%;text-align:start;margin-top:12px}
+.cookrow img{width:48px;height:48px;border-radius:15px;object-fit:cover}
+.botcards{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.botcards button{display:flex;align-items:center;gap:10px;background:#fff8f1;border:1px solid #f6dcc6;border-radius:14px;padding:6px;text-align:start;font-size:13px;font-weight:800;color:var(--ink)}
+.botcards img{width:44px;height:44px;border-radius:11px;object-fit:cover}
+.botcards small{display:block;font-weight:600;color:var(--mut);font-size:11.5px}
+.kpi .ic{position:absolute;top:12px;inset-inline-end:12px;width:30px;height:30px;opacity:.95}
+.av{width:38px;height:38px;border-radius:12px;object-fit:cover;flex:none}
+.tbl .av{width:32px;height:32px;border-radius:10px}
+.note{background:#fff8e6;border:1px dashed #f3c26b;border-radius:16px;padding:10px 12px;font-size:12.5px;color:#8a5a00;font-weight:600;display:flex;gap:8px;align-items:center;margin-top:10px}
+.note .ic{width:22px;height:22px}
+.stars{direction:ltr}
+.mini .ic{width:30px;height:30px}
+.hscroll .dish{margin-bottom:4px}
+.top .avatar{border-radius:14px}
+.cap{display:flex;align-items:center;gap:10px;margin-top:10px}
+.cap .prog{flex:1;height:10px}
+.cnt{min-width:20px;height:20px;border-radius:99px;background:var(--o);color:#fff;font-size:11px;font-weight:800;display:inline-grid;place-items:center;padding:0 6px}
+</style></head>
+<body><div id="app"></div><div id="toast"></div>
+<script>
+/* Akl Beity — home cooking & recipes app prototype */
+const $ = s => document.querySelector(s);
+const KEY = 'aklbeity_v1';
+const I = (n, c = '') => `<img class="ic ${c}" src="img/${n}.webp" alt="">`;
+const P = n => `ph/${n}.jpg`;
+const svg = {
+  menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>',
+  back: '<svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+  send: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11.5L21 3l-6.5 18-3-7.5L3 11.5z"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  phone: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'
+};
+
+/* ---------- data ---------- */
+const CATS = [
+  { id: 'home', ar: 'أكل بيتي', en: 'Home meals', ph: 'molokhia' },
+  { id: 'mahshi', ar: 'محاشي', en: 'Stuffed', ph: 'mahshi' },
+  { id: 'grill', ar: 'مشويات', en: 'Grills', ph: 'kofta' },
+  { id: 'sea', ar: 'أكل بحري', en: 'Seafood', ph: 'fish' },
+  { id: 'soup', ar: 'شوربة', en: 'Soups', ph: 'lentil' },
+  { id: 'bake', ar: 'فطير ومخبوزات', en: 'Bakery', ph: 'feteer' },
+  { id: 'sweets', ar: 'حلويات', en: 'Desserts', ph: 'basbousa' },
+  { id: 'healthy', ar: 'صحي ودايت', en: 'Healthy', ph: 'salad' }
+];
+const SIZES = [['فرد', '1 person', 1], ['فردين', '2 people', 1.8], ['عيلة 4', 'Family of 4', 3.4]];
+const PAYS = [
+  ['cash', 'cash', 'كاش عند الاستلام', 'Cash on delivery', '', ''],
+  ['card', 'card', 'فيزا أو ميزة', 'Visa or Meeza', 'دفع آمن بالكارت', 'Secure card payment'],
+  ['vf', 'phone', 'فودافون كاش', 'Vodafone Cash', 'من محفظتك على الموبايل', 'From your mobile wallet'],
+  ['insta', 'money', 'إنستاباي', 'InstaPay', 'تحويل فوري من البنك', 'Instant bank transfer'],
+  ['valu', 'wallet', 'تقسيط فاليو', 'valU installments', 'قسّط على 3 أو 6 شهور', 'Split over 3 or 6 months']
+];
+const SEED = () => ({
+  lang: 'ar', role: null, logged: false, onb: false, phone: '',
+  addr: { ar: 'مدينة نصر، شارع عباس العقاد، عمارة 14', en: 'Nasr City, Abbas El Akkad St, Bldg 14' },
+  cart: [], fav: ['d1', 'r1'], favR: ['r1', 'r4'], shop: [], msgs: [], coupon: null,
+  kitchenOpen: true, online: true, commission: 15, baseFee: 20,
+  coupons: [{ code: 'BEITY20', ar: 'خصم 20% لحد 60 ج.م', en: '20% off up to 60 EGP', used: 412, on: true }, { code: 'WELCOME', ar: 'خصم 30 ج.م لأول طلب', en: '30 EGP off first order', used: 188, on: true }, { code: 'FAMILY50', ar: 'خصم 50 ج.م على العيلة', en: '50 EGP off family meals', used: 64, on: false }],
+  payOn: { cash: true, card: true, vf: true, insta: true, valu: true },
+  cooks: [
+    { id: 'c1', ar: 'ماما سعاد', en: 'Mama Soad', ph: 'cook1', area: { ar: 'مدينة نصر', en: 'Nasr City' }, km: 1.2, rate: 4.9, orders: 1840, ok: 1, open: 1, cert: 1, bio: { ar: 'بطبخ لعيلتي من 30 سنة، وأشهر حاجة عندي الملوخية والمحشي ورز بلبن الفرن.', en: 'Cooking for my family for 30 years. Famous for molokhia, mahshi and baked rice pudding.' } },
+    { id: 'c2', ar: 'الشيف منى', en: 'Chef Mona', ph: 'cook2', area: { ar: 'مصر الجديدة', en: 'Heliopolis' }, km: 3.4, rate: 4.8, orders: 1260, ok: 1, open: 1, cert: 1, bio: { ar: 'متخصصة في المكرونة بالبشاميل والفطير والحلويات الشرقية.', en: 'Specialist in bechamel pasta, feteer and oriental desserts.' } },
+    { id: 'c3', ar: 'الحاج سيد', en: 'Hajj Sayed', ph: 'cook3', area: { ar: 'عين شمس', en: 'Ain Shams' }, km: 4.1, rate: 4.8, orders: 980, ok: 1, open: 1, cert: 1, bio: { ar: 'مشويات على الفحم وكشري بيتي وصواني الفرن.', en: 'Charcoal grills, home koshari and oven trays.' } },
+    { id: 'c4', ar: 'أم يوسف', en: 'Om Youssef', ph: 'cook4', area: { ar: 'الزيتون', en: 'El Zeitoun' }, km: 2.6, rate: 4.9, orders: 742, ok: 1, open: 1, cert: 1, bio: { ar: 'سمك وجمبري على الطريقة السكندرية، كل يوم طازة.', en: 'Alexandrian style fish and shrimp, fresh every day.' } },
+    { id: 'c5', ar: 'الشيف كريم', en: 'Chef Karim', ph: 'cook5', area: { ar: 'التجمع', en: 'New Cairo' }, km: 6.0, rate: 4.7, orders: 515, ok: 1, open: 0, cert: 1, bio: { ar: 'أكل صحي ودايت بسعرات محسوبة.', en: 'Healthy meals with counted calories.' } },
+    { id: 'c6', ar: 'مطبخ هبة', en: 'Heba Kitchen', ph: 'cook4', area: { ar: 'المعادي', en: 'Maadi' }, km: 9.0, rate: 0, orders: 0, ok: 0, open: 0, cert: 0, bio: { ar: 'طلب انضمام جديد: محاشي وطواجن.', en: 'New request: stuffed veggies and tagines.' } }
+  ],
+  dishes: [
+    { id: 'd1', cook: 'c1', cat: 'home', ph: 'molokhia', ar: 'ملوخية بالفراخ والأرز', en: 'Molokhia with chicken and rice', price: 165, rate: 4.9, n: 640, time: '60-90', kcal: 620, tag: 1, on: 1, left: 14, desc: { ar: 'ملوخية خضرا بالتقلية والطشة، مع ربع فرخة محمرة وأرز أبيض بالشعرية.', en: 'Fresh molokhia with garlic and coriander, a quarter roasted chicken and vermicelli rice.' } },
+    { id: 'd2', cook: 'c1', cat: 'mahshi', ph: 'mahshi', ar: 'محشي مشكل (كيلو)', en: 'Mixed mahshi (1 kg)', price: 220, rate: 4.9, n: 512, time: '90-120', kcal: 540, tag: 2, on: 1, left: 9, desc: { ar: 'فلفل وكوسة وباذنجان وورق عنب، محشية بالأرز والخلطة الخضرا وصلصة الطماطم.', en: 'Peppers, zucchini, eggplant and vine leaves stuffed with herbed rice and tomato sauce.' } },
+    { id: 'd6', cook: 'c1', cat: 'home', ph: 'okra', ar: 'طاجن بامية باللحمة', en: 'Okra tagine with beef', price: 210, rate: 4.8, n: 301, time: '60-90', kcal: 580, on: 1, left: 8, desc: { ar: 'بامية صغيرة باللحمة البتلو في الفرن بصلصة الطماطم والتوم.', en: 'Baby okra and veal baked in tomato and garlic sauce.' } },
+    { id: 'd12', cook: 'c1', cat: 'sweets', ph: 'ricepud', ar: 'رز بلبن بالفرن', en: 'Baked rice pudding', price: 35, rate: 5.0, n: 880, time: '30-45', kcal: 260, tag: 2, on: 1, left: 30, desc: { ar: 'رز بلبن كريمي ووشه محمر في الفرن، بالمكسرات أو سادة.', en: 'Creamy rice pudding with a golden baked top, plain or with nuts.' } },
+    { id: 'd4', cook: 'c2', cat: 'home', ph: 'bechamel', ar: 'مكرونة بالبشاميل', en: 'Bechamel pasta bake', price: 140, rate: 4.8, n: 455, time: '45-60', kcal: 710, tag: 1, on: 1, left: 12, desc: { ar: 'صينية مكرونة بالبشاميل واللحمة المفرومة، وشها جبنة محمرة.', en: 'Pasta baked with minced beef and bechamel, golden cheese on top.' } },
+    { id: 'd5', cook: 'c2', cat: 'home', ph: 'chicken', ar: 'فراخ محمرة بالبطاطس', en: 'Roast chicken with potatoes', price: 190, rate: 4.7, n: 390, time: '60-75', kcal: 680, on: 1, left: 10, desc: { ar: 'نص فرخة متبلة بالتوم والليمون، مع بطاطس فرن.', en: 'Half chicken marinated in garlic and lemon, with oven potatoes.' } },
+    { id: 'd10', cook: 'c2', cat: 'bake', ph: 'feteer', ar: 'فطير مشلتت بالعسل والقشطة', en: 'Feteer with honey and cream', price: 150, rate: 4.9, n: 270, time: '45-60', kcal: 820, on: 1, left: 6, desc: { ar: 'فطير بلدي بالسمنة البلدي، معاه عسل نحل وقشطة وجبنة قديمة.', en: 'Flaky country pastry with honey, clotted cream and aged cheese.' } },
+    { id: 'd11', cook: 'c2', cat: 'sweets', ph: 'omali', ar: 'أم علي بالمكسرات', en: 'Om Ali with nuts', price: 70, rate: 4.8, n: 360, time: '30-45', kcal: 450, on: 1, left: 15, desc: { ar: 'أم علي سخنة باللبن والقشطة والمكسرات وجوز الهند.', en: 'Hot Om Ali with milk, cream, nuts and coconut.' } },
+    { id: 'd17', cook: 'c2', cat: 'sweets', ph: 'basbousa', ar: 'بسبوسة بالقشطة (صينية)', en: 'Basbousa with cream (tray)', price: 180, rate: 4.9, n: 205, time: '60-90', kcal: 380, on: 1, left: 4, desc: { ar: 'صينية بسبوسة محشية قشطة بالشربات الخفيف.', en: 'A tray of semolina cake filled with cream and light syrup.' } },
+    { id: 'd3', cook: 'c3', cat: 'home', ph: 'koshari', ar: 'كشري بيتي', en: 'Homemade koshari', price: 75, rate: 4.8, n: 720, time: '30-45', kcal: 650, tag: 2, on: 1, left: 25, desc: { ar: 'رز وعدس ومكرونة وحمص بالصلصة والدقة والبصل المقرمش.', en: 'Rice, lentils, pasta and chickpeas with tomato sauce, garlic vinegar and crispy onions.' } },
+    { id: 'd7', cook: 'c3', cat: 'grill', ph: 'kofta', ar: 'كفتة مشوية على الفحم', en: 'Charcoal grilled kofta', price: 230, rate: 4.8, n: 410, time: '45-60', kcal: 690, tag: 1, on: 1, left: 11, desc: { ar: 'ربع كيلو كفتة على الفحم مع طحينة وسلطة وعيش بلدي.', en: 'Quarter kilo charcoal kofta with tahini, salad and baladi bread.' } },
+    { id: 'd8', cook: 'c3', cat: 'grill', ph: 'meat', ar: 'لحمة بالأرز البسمتي', en: 'Beef with basmati rice', price: 260, rate: 4.7, n: 198, time: '75-90', kcal: 760, on: 1, left: 7, desc: { ar: 'لحمة ضاني مسبكة مع أرز بسمتي بالبهارات.', en: 'Slow cooked lamb with spiced basmati rice.' } },
+    { id: 'd16', cook: 'c3', cat: 'home', ph: 'potato', ar: 'صينية بطاطس باللحمة', en: 'Potato and beef tray', price: 195, rate: 4.7, n: 233, time: '60-90', kcal: 640, on: 1, left: 9, desc: { ar: 'بطاطس وبصل ولحمة في صلصة الطماطم في الفرن.', en: 'Potatoes, onions and beef baked in tomato sauce.' } },
+    { id: 'd13', cook: 'c4', cat: 'sea', ph: 'fish', ar: 'بلطي مشوي مع رز صيادية', en: 'Grilled tilapia with sayadeya rice', price: 240, rate: 4.9, n: 344, time: '45-60', kcal: 590, tag: 1, on: 1, left: 10, desc: { ar: 'سمك بلطي مشوي بالردة والتتبيلة السكندري مع رز صيادية وسلطة طحينة.', en: 'Alexandrian grilled tilapia with sayadeya rice and tahini salad.' } },
+    { id: 'd14', cook: 'c4', cat: 'sea', ph: 'shrimp', ar: 'جمبري بالرز والصوص', en: 'Shrimp with rice and sauce', price: 320, rate: 4.8, n: 150, time: '45-60', kcal: 610, on: 1, left: 5, desc: { ar: 'جمبري وسط بالتوم والزبدة مع رز صيادية.', en: 'Medium shrimp in garlic butter with sayadeya rice.' } },
+    { id: 'd9', cook: 'c5', cat: 'soup', ph: 'lentil', ar: 'شوربة عدس بالليمون', en: 'Lentil soup with lemon', price: 55, rate: 4.8, n: 290, time: '20-30', kcal: 240, on: 1, left: 20, desc: { ar: 'شوربة عدس أصفر بالجزر والكمون، معاها عيش محمص وليمون.', en: 'Yellow lentil soup with carrot and cumin, toasted bread and lemon.' } },
+    { id: 'd15', cook: 'c5', cat: 'healthy', ph: 'salad', ar: 'بول سلطة بالتونة', en: 'Tuna salad bowl', price: 95, rate: 4.6, n: 175, time: '20-30', kcal: 320, on: 1, left: 18, desc: { ar: 'خس وخيار وطماطم وذرة وتونة بصوص الزبادي، 320 سعر.', en: 'Lettuce, cucumber, tomato, corn and tuna with yogurt dressing, 320 kcal.' } },
+    { id: 'd18', cook: 'c5', cat: 'healthy', ph: 'omelet', ar: 'فطار صحي بالبيض', en: 'Healthy egg breakfast', price: 60, rate: 4.6, n: 120, time: '20-30', kcal: 290, on: 1, left: 16, desc: { ar: 'أومليت بالخضار والجبنة القريش وعيش أسمر.', en: 'Veggie omelette with cottage cheese and brown bread.' } }
+  ],
+  recipes: [
+    { id: 'r1', ph: 'molokhia', ar: 'ملوخية خضرا بالطشة', en: 'Green molokhia with garlic', cat: 'lunch', time: 45, lvl: 1, serv: 4, kcal: 180, by: 'c1', likes: 2410, ok: 1, dish: 'd1',
+      ing: [['leafy', 'ملوخية خضرا', 'Fresh molokhia', 500, 'جرام', 'g'], ['leg', 'شوربة فراخ', 'Chicken stock', 4, 'كوباية', 'cups'], ['garlic', 'توم مفروم', 'Minced garlic', 8, 'فص', 'cloves'], ['herb', 'كسبرة ناشفة', 'Dried coriander', 2, 'معلقة', 'tbsp'], ['butter', 'سمنة', 'Ghee', 2, 'معلقة', 'tbsp'], ['salt', 'ملح وفلفل', 'Salt and pepper', 1, 'رشة', 'pinch']],
+      steps: [['سخني الشوربة لحد ما تغلي على نار متوسطة.', 'Bring the stock to a boil over medium heat.', 5], ['ضيفي الملوخية وقلّبي كويس، وسيبيها لحد ما تغلي تاني من غير غطا.', 'Add the molokhia, stir well and let it come back to a boil uncovered.', 3], ['في طاسة، شوّحي التوم في السمنة لحد ما يصفر، وضيفي الكسبرة.', 'In a pan, fry the garlic in ghee until golden, then add the coriander.', 2], ['اعملي الطشة على الملوخية وغطيها دقيقة، وقدميها مع الأرز والفراخ.', 'Pour the garlic over the molokhia, cover for a minute and serve with rice and chicken.', 1]] },
+    { id: 'r2', ph: 'mahshi', ar: 'محشي كوسة وفلفل', en: 'Stuffed zucchini and peppers', cat: 'lunch', time: 90, lvl: 2, serv: 4, kcal: 420, by: 'c1', likes: 1870, ok: 1, dish: 'd2',
+      ing: [['pepper', 'فلفل رومي صغير', 'Small bell peppers', 8, 'حبة', 'pcs'], ['cucumber', 'كوسة', 'Zucchini', 1, 'كيلو', 'kg'], ['rice', 'أرز مصري', 'Egyptian rice', 2, 'كوباية', 'cups'], ['tomato', 'عصير طماطم', 'Tomato juice', 3, 'كوباية', 'cups'], ['onion', 'بصل مبشور', 'Grated onion', 2, 'حبة', 'pcs'], ['herb', 'شبت وبقدونس وكسبرة', 'Dill, parsley and coriander', 1, 'حزمة', 'bunch']],
+      steps: [['اغسلي الأرز واخلطيه مع الخضرة والبصل والطماطم والملح والبهارات.', 'Rinse the rice and mix with herbs, onion, tomato, salt and spices.', 0], ['قوّري الكوسة والفلفل واحشيهم لحد التلت بس.', 'Core the zucchini and peppers and stuff them two thirds full.', 0], ['رصيهم في الحلة وغطيهم بعصير الطماطم والشوربة.', 'Arrange them in the pot and cover with tomato juice and stock.', 0], ['سيبيهم على نار عالية لحد الغليان، وبعدين هادية 40 دقيقة.', 'Boil on high heat, then simmer on low for 40 minutes.', 40]] },
+    { id: 'r3', ph: 'koshari', ar: 'كشري مصري أصلي', en: 'Classic Egyptian koshari', cat: 'lunch', time: 60, lvl: 2, serv: 4, kcal: 600, by: 'c3', likes: 3120, ok: 1, dish: 'd3',
+      ing: [['rice', 'أرز', 'Rice', 2, 'كوباية', 'cups'], ['beans', 'عدس بجبة', 'Brown lentils', 1, 'كوباية', 'cup'], ['pasta', 'مكرونة صغيرة', 'Small pasta', 250, 'جرام', 'g'], ['onion', 'بصل للتحمير', 'Onions for frying', 3, 'حبة', 'pcs'], ['tomato', 'صلصة طماطم', 'Tomato sauce', 2, 'كوباية', 'cups'], ['garlic', 'توم وخل للدقة', 'Garlic and vinegar', 6, 'فص', 'cloves']],
+      steps: [['اسلقي العدس 20 دقيقة لحد ما يستوي نص سوا.', 'Boil the lentils for 20 minutes until half cooked.', 20], ['حمّري البصل شرائح رفيعة لحد ما يبقى مقرمش.', 'Fry thinly sliced onions until crispy.', 8], ['اطبخي الأرز مع العدس في زيت البصل.', 'Cook the rice with the lentils in the onion oil.', 15], ['اسلقي المكرونة، واعملي الصلصة بالتوم والخل والكمون، ورصّي الطبق.', 'Boil the pasta, make the garlicky tomato sauce and layer the plate.', 10]] },
+    { id: 'r4', ph: 'bechamel', ar: 'مكرونة بالبشاميل', en: 'Bechamel pasta bake', cat: 'lunch', time: 70, lvl: 2, serv: 6, kcal: 690, by: 'c2', likes: 2760, ok: 1, dish: 'd4',
+      ing: [['pasta', 'مكرونة قلم', 'Penne pasta', 500, 'جرام', 'g'], ['meat', 'لحمة مفرومة', 'Minced beef', 500, 'جرام', 'g'], ['milk', 'لبن', 'Milk', 4, 'كوباية', 'cups'], ['butter', 'زبدة', 'Butter', 4, 'معلقة', 'tbsp'], ['flour', 'دقيق', 'Flour', 4, 'معلقة', 'tbsp'], ['cheese', 'جبنة موتزاريلا', 'Mozzarella', 200, 'جرام', 'g']],
+      steps: [['اسلقي المكرونة نص سوا وصفيها.', 'Boil the pasta until half cooked and drain.', 8], ['شوّحي اللحمة مع البصل والصلصة والبهارات.', 'Cook the beef with onion, tomato paste and spices.', 12], ['اعملي البشاميل: زبدة ودقيق ولبن وقلّبي لحد ما يتقل.', 'Make the bechamel: butter, flour and milk, stir until thick.', 6], ['رصّي طبقات واعملي الوش بالبشاميل والجبنة، وادخليها الفرن.', 'Layer, top with bechamel and cheese, then bake.', 30]] },
+    { id: 'r5', ph: 'lentil', ar: 'شوربة عدس', en: 'Lentil soup', cat: 'soup', time: 35, lvl: 1, serv: 4, kcal: 230, by: 'c5', likes: 1540, ok: 1, dish: 'd9',
+      ing: [['beans', 'عدس أصفر', 'Yellow lentils', 1.5, 'كوباية', 'cups'], ['carrot', 'جزر', 'Carrot', 1, 'حبة', 'pc'], ['onion', 'بصلة', 'Onion', 1, 'حبة', 'pc'], ['tomato', 'طماطم', 'Tomato', 1, 'حبة', 'pc'], ['salt', 'كمون وملح', 'Cumin and salt', 1, 'معلقة', 'tsp'], ['lemon', 'ليمون للتقديم', 'Lemon to serve', 1, 'حبة', 'pc']],
+      steps: [['اغسلي العدس وحطيه مع الخضار في 6 كوبايات مية.', 'Rinse the lentils and add the vegetables to 6 cups of water.', 0], ['سيبيه يغلي وبعدين على نار هادية لحد ما يستوي.', 'Boil, then simmer until soft.', 20], ['اضربيه في الخلاط وضيفي الكمون والملح.', 'Blend and season with cumin and salt.', 2], ['قدميه سخن مع عيش محمص وليمون.', 'Serve hot with toasted bread and lemon.', 0]] },
+    { id: 'r6', ph: 'omali', ar: 'أم علي بالقشطة', en: 'Om Ali with cream', cat: 'sweets', time: 40, lvl: 1, serv: 6, kcal: 450, by: 'c2', likes: 1990, ok: 1, dish: 'd11',
+      ing: [['bread', 'رقاق أو كرواسون', 'Puff pastry or croissant', 6, 'حبة', 'pcs'], ['milk', 'لبن', 'Milk', 1, 'لتر', 'L'], ['sugar', 'سكر', 'Sugar', 0.75, 'كوباية', 'cup'], ['butter', 'قشطة', 'Cream', 1, 'علبة', 'pack'], ['honey', 'مكسرات وزبيب', 'Nuts and raisins', 1, 'كوباية', 'cup']],
+      steps: [['قطّعي العجين في البايركس ورشي المكسرات.', 'Break the pastry into a dish and add the nuts.', 0], ['سخني اللبن مع السكر وصبيه على العجين.', 'Heat the milk with sugar and pour it over.', 5], ['وزعي القشطة على الوش.', 'Spread the cream on top.', 0], ['ادخليها الفرن لحد ما الوش يحمر.', 'Bake until the top is golden.', 15]] },
+    { id: 'r7', ph: 'okra', ar: 'طاجن بامية باللحمة', en: 'Okra and beef tagine', cat: 'lunch', time: 80, lvl: 2, serv: 4, kcal: 520, by: 'c1', likes: 1320, ok: 1, dish: 'd6',
+      ing: [['meat', 'لحمة بتلو مكعبات', 'Veal cubes', 500, 'جرام', 'g'], ['leafy', 'بامية صغيرة', 'Baby okra', 750, 'جرام', 'g'], ['tomato', 'عصير طماطم', 'Tomato juice', 2, 'كوباية', 'cups'], ['garlic', 'توم', 'Garlic', 5, 'فص', 'cloves'], ['onion', 'بصلة', 'Onion', 1, 'حبة', 'pc']],
+      steps: [['سلقي اللحمة مع البصل والبهارات لحد ما تستوي.', 'Boil the beef with onion and spices until tender.', 45], ['شوحي البامية والتوم في الطاجن.', 'Sauté the okra and garlic in the tagine.', 5], ['ضيفي اللحمة وعصير الطماطم والشوربة.', 'Add the beef, tomato juice and stock.', 0], ['ادخليه الفرن لحد ما الصلصة تتسبك.', 'Bake until the sauce thickens.', 25]] },
+    { id: 'r8', ph: 'chicken', ar: 'فراخ محمرة في الفرن', en: 'Oven roast chicken', cat: 'lunch', time: 75, lvl: 1, serv: 4, kcal: 560, by: 'c2', likes: 2210, ok: 1, dish: 'd5',
+      ing: [['leg', 'فرخة مقطعة', 'Whole chicken, cut', 1, 'فرخة', 'chicken'], ['potato', 'بطاطس', 'Potatoes', 4, 'حبة', 'pcs'], ['lemon', 'ليمون', 'Lemon', 2, 'حبة', 'pcs'], ['garlic', 'توم', 'Garlic', 6, 'فص', 'cloves'], ['oil', 'زيت زيتون', 'Olive oil', 3, 'معلقة', 'tbsp']],
+      steps: [['تبّلي الفراخ بالتوم والليمون والزيت والبهارات.', 'Marinate the chicken with garlic, lemon, oil and spices.', 0], ['سيبيها في التلاجة نص ساعة على الأقل.', 'Leave it in the fridge for at least half an hour.', 30], ['رصيها مع البطاطس في الصينية وغطيها بالفويل.', 'Arrange with the potatoes in a tray and cover with foil.', 0], ['ادخليها الفرن 40 دقيقة واكشفيها آخر 10 دقايق تحمر.', 'Bake 40 minutes, uncover for the last 10 to brown.', 40]] },
+    { id: 'r9', ph: 'basbousa', ar: 'كيكة البرتقال الإسفنجية', en: 'Fluffy orange cake', cat: 'sweets', time: 50, lvl: 1, serv: 8, kcal: 310, by: 'user', uar: 'نورا أحمد', uen: 'Noura Ahmed', likes: 0, ok: 0,
+      ing: [['egg', 'بيض', 'Eggs', 4, 'حبة', 'pcs'], ['flour', 'دقيق', 'Flour', 2, 'كوباية', 'cups'], ['sugar', 'سكر', 'Sugar', 1, 'كوباية', 'cup'], ['lemon', 'عصير برتقال', 'Orange juice', 1, 'كوباية', 'cup']],
+      steps: [['اخفقي البيض والسكر.', 'Whisk eggs and sugar.', 5], ['ضيفي العصير والدقيق.', 'Add juice and flour.', 0], ['اخبزيها 35 دقيقة.', 'Bake 35 minutes.', 35]] },
+    { id: 'r10', ph: 'kofta', ar: 'حواوشي بيتي', en: 'Homemade hawawshi', cat: 'lunch', time: 40, lvl: 1, serv: 4, kcal: 640, by: 'user', uar: 'محمد عادل', uen: 'Mohamed Adel', likes: 0, ok: 0,
+      ing: [['meat', 'لحمة مفرومة', 'Minced beef', 500, 'جرام', 'g'], ['bread', 'عيش بلدي', 'Baladi bread', 4, 'رغيف', 'loaves'], ['onion', 'بصل وفلفل', 'Onion and pepper', 2, 'حبة', 'pcs']],
+      steps: [['اخلطي اللحمة بالبصل والفلفل والبهارات.', 'Mix the beef with onion, pepper and spices.', 0], ['احشي العيش وادخليه الفرن.', 'Stuff the bread and bake.', 25]] }
+  ],
+  drivers: [
+    { id: 'v1', ar: 'كريم سعيد', en: 'Karim Saeed', on: 1, trips: 1240, rate: 4.9, ph: '01012345678' },
+    { id: 'v2', ar: 'محمود علي', en: 'Mahmoud Ali', on: 1, trips: 980, rate: 4.8, ph: '01198765432' },
+    { id: 'v3', ar: 'أحمد حسن', en: 'Ahmed Hassan', on: 0, trips: 610, rate: 4.7, ph: '01234567890' },
+    { id: 'v4', ar: 'يوسف عادل', en: 'Youssef Adel', on: 1, trips: 455, rate: 4.9, ph: '01555123456' }
+  ],
+  customers: [
+    { ar: 'سارة محمود', en: 'Sara Mahmoud', orders: 34, spent: 5820, ph: '01012345678', area: 'مدينة نصر' },
+    { ar: 'عمر خالد', en: 'Omar Khaled', orders: 21, spent: 3950, ph: '01198765432', area: 'مصر الجديدة' },
+    { ar: 'منى إبراهيم', en: 'Mona Ibrahim', orders: 17, spent: 2810, ph: '01234567890', area: 'التجمع' },
+    { ar: 'حسام فتحي', en: 'Hossam Fathy', orders: 9, spent: 1405, ph: '01555123456', area: 'الزيتون' },
+    { ar: 'ياسمين علي', en: 'Yasmin Ali', orders: 6, spent: 980, ph: '01066677788', area: 'المعادي' }
+  ],
+  orders: [
+    { id: 1087, items: [['d1', 1, 1], ['d12', 0, 2]], sub: 365, fee: 20, disc: 0, total: 385, cook: 'c1', st: 3, drv: 'v1', cust: 0, t: '13:40', pay: 'cash', rated: 0, when: 0 },
+    { id: 1079, items: [['d4', 2, 1]], sub: 475, fee: 20, disc: 60, total: 435, cook: 'c2', st: 4, drv: 'v2', cust: 0, t: 'أمس', pay: 'vf', rated: 5, when: 0 },
+    { id: 1064, items: [['d7', 0, 2]], sub: 460, fee: 20, disc: 0, total: 480, cook: 'c3', st: 4, drv: 'v4', cust: 0, t: 'أمس', pay: 'card', rated: 0, when: 0 },
+    { id: 1088, items: [['d2', 2, 1], ['d6', 1, 1]], sub: 1125, fee: 20, disc: 0, total: 1145, cook: 'c1', st: 0, drv: null, cust: 1, t: '14:05', pay: 'insta', rated: 0, when: 0 },
+    { id: 1086, items: [['d1', 0, 3]], sub: 495, fee: 20, disc: 0, total: 515, cook: 'c1', st: 1, drv: null, cust: 2, t: '13:20', pay: 'cash', rated: 0, when: 0 },
+    { id: 1085, items: [['d13', 1, 1]], sub: 430, fee: 20, disc: 0, total: 450, cook: 'c4', st: 2, drv: 'v2', cust: 3, t: '13:05', pay: 'card', rated: 0, when: 0 },
+    { id: 1084, items: [['d3', 0, 4]], sub: 300, fee: 20, disc: 30, total: 290, cook: 'c3', st: 4, drv: 'v4', cust: 4, t: '12:30', pay: 'valu', rated: 4, when: 0 }
+  ],
+  kJobs: [1088], dJob: { id: 1085, stage: 0 }, trips: 7, earnToday: 385, kBalance: 6420,
+  notif: [['gift', 'خصم 20% على أكل ماما سعاد النهارده', '20% off Mama Soad meals today'], ['book', 'وصفة جديدة: طاجن بامية باللحمة', 'New recipe: okra and beef tagine'], ['scooter', 'طلبك #1087 مع المندوب', 'Order #1087 is with the driver']]
+});
+
+let D;
+try { D = JSON.parse(localStorage.getItem(KEY)) || SEED(); } catch (e) { D = SEED(); }
+const save = () => localStorage.setItem(KEY, JSON.stringify(D));
+const V = { view: null, sheet: null, cat: 'all', onb: 0, ostat: 'all', track: null, timers: [], rcat: 'all', serv: null, got: [], step: 0, size: 0, qty: 1, pay: 'cash', when: 0, slot: 0, kseg: 'menu', aost: 'all', fseg: 'd', q: '' };
+
+const T = (ar, en) => D.lang === 'ar' ? ar : en;
+const N = o => o ? (D.lang === 'ar' ? o.ar : o.en) : '';
+const M = v => `<bdi dir="ltr" class="num">${Number(v).toLocaleString('en-US')}</bdi> ${T('ج.م', 'EGP')}`;
+const nb = v => `<bdi dir="ltr" class="num">${v}</bdi>`;
+const cook = id => D.cooks.find(c => c.id === id);
+const dish = id => D.dishes.find(d => d.id === id);
+const rcp = id => D.recipes.find(r => r.id === id);
+const drv = id => D.drivers.find(d => d.id === id);
+const price = (d, s) => Math.round(d.price * SIZES[s][2] / 5) * 5;
+const STATUS = () => [T('جديد', 'New'), T('بيتطبخ', 'Cooking'), T('مع المندوب', 'With driver'), T('في الطريق', 'On the way'), T('اتسلم', 'Delivered')];
+const stBadge = s => `<span class="badge ${['o', 'b', 'b', 'o', ''][s]}">${STATUS()[s]}</span>`;
+const LVL = () => ['', T('سهلة', 'Easy'), T('متوسطة', 'Medium'), T('محترفة', 'Advanced')];
+const RCATS = [['all', 'الكل', 'All', 'book'], ['lunch', 'غدا', 'Lunch', 'pot'], ['soup', 'شوربة', 'Soups', 'soup'], ['sweets', 'حلويات', 'Desserts', 'cake'], ['quick', 'أقل من 45 دقيقة', 'Under 45 min', 'timer']];
+const custName = i => [T('سارة محمود', 'Sara Mahmoud'), T('عمر خالد', 'Omar Khaled'), T('منى إبراهيم', 'Mona Ibrahim'), T('حسام فتحي', 'Hossam Fathy'), T('ياسمين علي', 'Yasmin Ali')][i] || T('عميل', 'Customer');
+const tLabel = t => t === 'أمس' ? T('أمس', 'Yesterday') : nb(t);
+const fmtQ = q => { const w = Math.floor(q), f = q - w; const fr = f > .85 ? 1 : f > .6 ? '¾' : f > .4 ? '½' : f > .15 ? '¼' : ''; if (fr === 1) return String(w + 1); return (w ? w : '') + (fr ? (w ? ' ' : '') + fr : '') || '¼'; };
+
+let tT;
+function toast(m, ic = 'check') { const t = $('#toast'); t.innerHTML = I(ic, 's') + `<span>${m}</span>`; t.classList.add('show'); clearTimeout(tT); tT = setTimeout(() => t.classList.remove('show'), 2400); }
+function sheet(html) { close(); const o = document.createElement('div'); o.className = 'ov'; o.dataset.a = 'close'; const s = document.createElement('div'); s.className = 'sheet'; s.innerHTML = '<div class="grab"></div>' + html; document.body.append(o, s); }
+function close() { document.querySelectorAll('.ov,.sheet').forEach(e => e.remove()); }
+
+/* ---------- shell ---------- */
+const TABS = {
+  customer: [['home', 'home', 'الرئيسية', 'Home'], ['recipes', 'book', 'الوصفات', 'Recipes'], ['assist', 'robot', 'الشيف الذكي', 'AI chef'], ['orders', 'receipt', 'طلباتي', 'Orders']],
+  cook: [['kdash', 'chef', 'مطبخي', 'Kitchen'], ['korders', 'receipt', 'الطلبات', 'Orders'], ['kmenu', 'plate', 'المنيو', 'Menu'], ['kearn', 'money', 'الأرباح', 'Earnings']],
+  driver: [['ddash', 'scooter', 'الرحلات', 'Trips'], ['dearn', 'money', 'الأرباح', 'Earnings'], ['dhist', 'clip', 'السجل', 'History']],
+  admin: [['adash', 'chart', 'لوحة', 'Dashboard'], ['aorders', 'receipt', 'الطلبات', 'Orders'], ['acooks', 'chef', 'المطابخ', 'Kitchens'], ['arecipes', 'book', 'الوصفات', 'Recipes'], ['aset', 'gear', 'الإعدادات', 'Settings']]
+};
+function shell(body, opts = {}) {
+  const tabs = D.logged && D.role && !opts.noTabs ? `<nav class="tabs"><div class="bar">${TABS[D.role].map(t => `<button class="tab ${V.view === t[0] ? 'on' : ''}" data-a="go" data-v="${t[0]}">${I(t[1])}${T(t[2], t[3])}</button>`).join('')}</div></nav>` : '';
+  return body + tabs;
+}
+function topbar(title, sub = '', dark = false, left = '', right = '') {
+  return `<header class="top ${dark ? 'dark' : ''}">${left || `<button class="ibtn" data-a="menu" aria-label="menu">${svg.menu}</button>`}<h1>${title}${sub ? `<small>${sub}</small>` : ''}</h1>${right || `<button class="ibtn" data-a="notif">${I('bell', 's')}<i class="dot"></i></button>`}</header>`;
+}
+const backBtn = (v = 'home') => `<button class="ibtn" data-a="go" data-v="${v}">${svg.back}</button>`;
+function render(keep) {
+  document.documentElement.dir = D.lang === 'ar' ? 'rtl' : 'ltr';
+  document.documentElement.lang = D.lang;
+  const y = window.scrollY;
+  let html;
+  if (!D.role) html = VIEWS.landing();
+  else if (!D.logged) html = VIEWS.login();
+  else if (D.role === 'customer' && !D.onb) html = VIEWS.onboard();
+  else { if (!V.view || !VIEWS[V.view]) V.view = TABS[D.role][0][0]; html = VIEWS[V.view](); }
+  $('#app').innerHTML = html;
+  if (keep) window.scrollTo(0, y); else window.scrollTo(0, 0);
+  after();
+}
+function after() {
+  stopTimers();
+  if (V.view === 'track') startMap();
+  if (V.view === 'ddash' && D.dJob && D.dJob.stage === 0) countdown('dcount', 30, () => { D.dJob = null; save(); toast(T('العرض انتهى', 'Offer expired'), 'timer'); render(1); });
+  if (V.view === 'kdash' && D.kJobs.length) countdown('kcount', 90, () => { });
+  if (V.view === 'assist') { const c = $('#chatEnd'); c && c.scrollIntoView(); }
+  if (V.view === 'cookmode' && V.tRun) runTimer();
+}
+function stopTimers() { V.timers.forEach(clearInterval); V.timers = []; if (V.raf) cancelAnimationFrame(V.raf); }
+function countdown(id, total, done) {
+  let left = total; const el = $('#' + id); if (!el) return;
+  const ring = el.querySelector('circle.p'), lab = el.querySelector('b'); const C = 2 * Math.PI * 28;
+  const tick = () => { if (ring) ring.style.strokeDashoffset = C * (1 - left / total); if (lab) lab.textContent = left; };
+  tick();
+  V.timers.push(setInterval(() => { left--; tick(); if (left <= 0) { stopTimers(); done(); } }, 1000));
+}
+const ringHTML = (id, n, c = '#ffc845') => `<div class="ring" id="${id}"><svg viewBox="0 0 66 66"><circle cx="33" cy="33" r="28" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="6"/><circle class="p" cx="33" cy="33" r="28" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${2 * Math.PI * 28}" stroke-dashoffset="0" style="transition:stroke-dashoffset 1s linear"/></svg><b class="num">${n}</b></div>`;
+
+/* ---------- views ---------- */
+const VIEWS = {};
+VIEWS.landing = () => `<div class="land fadein">
+  <div class="langsw"><span class="chip">${I('pin', 's')} ${T('القاهرة', 'Cairo')}</span><button class="chip" data-a="lang">${I('globe', 's')} ${T('English', 'عربي')}</button></div>
+  <img class="logo" src="img/emblem.png" alt="">
+  <div class="wm">${T('أكل بيتي', 'Akl Beity')}<small>AKL BEITY</small></div>
+  <p class="s">${T('أكل بيتي سخن من مطابخ حواليك، ووصفات تطبخها بنفسك', 'Hot home cooked meals from kitchens near you, and recipes to cook yourself')}</p>
+  <div class="roles">
+    ${[['customer', 'bags', 'عميل', 'Customer', 'اطلب أكل بيتي واتعلم وصفات', 'Order home food and learn recipes'],
+    ['cook', 'chef', 'طباخ / مطبخ بيتي', 'Home cook', 'اعرض أكلك واستقبل الطلبات', 'Sell your food and get orders'],
+    ['driver', 'scooter', 'مندوب توصيل', 'Driver', 'رحلات وأرباح يومية', 'Trips and daily earnings'],
+    ['admin', 'admin', 'الإدارة', 'Admin', 'تحكم كامل في التطبيق', 'Full control of the app']]
+    .map(r => `<button class="role" data-a="role" data-r="${r[0]}">${I(r[1], 'xl')}<b>${T(r[2], r[3])}</b><small>${T(r[4], r[5])}</small></button>`).join('')}
+  </div>
+  <p class="s" style="margin-top:auto;padding-top:20px;font-size:12px">${T('نسخة تجريبية للعرض', 'Demo preview version')}</p>
+</div>`;
+
+VIEWS.login = () => {
+  const R = { customer: ['عميل', 'Customer', 'bags'], cook: ['طباخ / مطبخ بيتي', 'Home cook', 'chef'], driver: ['مندوب توصيل', 'Driver', 'scooter'], admin: ['الإدارة', 'Admin', 'admin'] }[D.role];
+  return `<div class="scr fadein" style="padding-top:20px;padding-bottom:30px">
+  <button class="ibtn" data-a="unrole">${svg.back}</button>
+  <div style="text-align:center;margin-top:16px">
+    <img src="img/emblem.png" style="width:110px;margin:0 auto;border-radius:28px;box-shadow:var(--osh)" alt="">
+    <h2 style="font-size:24px;font-weight:800;margin-top:16px">${T('أهلاً بيك في أكل بيتي', 'Welcome to Akl Beity')}</h2>
+    <span class="chip g" style="margin-top:8px">${I(R[2], 's')} ${T(R[0], R[1])}</span>
+  </div>
+  ${V.otp ? `
+    <p class="mut" style="text-align:center;margin-top:22px">${T('بعتنالك كود على', 'We sent a code to')} ${nb('+20 ' + (D.phone || '1012345678'))}</p>
+    <div class="otp">${[1, 2, 3, 4].map(i => `<input inputmode="numeric" maxlength="1" value="${V.otpFill ? i : ''}" data-otp="${i}">`).join('')}</div>
+    <button class="btn" style="margin-top:22px" data-a="verify">${T('تأكيد ودخول', 'Verify and continue')}</button>
+    <button class="btn line" style="margin-top:10px" data-a="otpfill">${T('املأ الكود التجريبي', 'Fill demo code')}</button>`
+    : `<label class="field" style="margin-top:26px"><span>${T('رقم الموبايل', 'Mobile number')}</span>
+      <div class="row" style="direction:ltr"><span class="inp" style="width:86px;display:grid;place-items:center;font-weight:800">+20</span><input class="inp" id="phone" inputmode="tel" placeholder="10 1234 5678" value="${D.phone}"></div></label>
+    <button class="btn" style="margin-top:20px" data-a="sendotp">${T('ابعت كود التحقق', 'Send verification code')}</button>
+    <p class="mut" style="text-align:center;margin-top:14px;font-size:12px">${T('بالدخول انت موافق على الشروط وسياسة الخصوصية', 'By continuing you accept the terms and privacy policy')}</p>`}
+  </div>`;
+};
+
+const ONB = [
+  ['ob1', 'أكل بيتي بجد من مطابخ حواليك', 'Real home food from kitchens near you', 'ستات بيوت وطباخين متأكدين بشهادات صحية، بيطبخوا كل يوم أكل طازة زي أكل البيت بالظبط.', 'Verified home cooks with health certificates, cooking fresh food every day just like home.'],
+  ['ob2', 'وصفات خطوة بخطوة', 'Step by step recipes', 'مئات الوصفات المصرية بالمقادير والتايمر، وتقدر تكبر أو تصغر الكمية على عدد الأفراد.', 'Hundreds of Egyptian recipes with timers, scaled to the number of people you cook for.'],
+  ['ob3', 'يوصلك سخن لحد البيت', 'Delivered hot to your door', 'تابع المندوب على الخريطة، وادفع كاش أو فيزا أو فودافون كاش أو إنستاباي أو قسّط بفاليو.', 'Track your driver on the map and pay cash, card, Vodafone Cash, InstaPay or valU.']
+];
+VIEWS.onboard = () => { const o = ONB[V.onb]; return `<div class="onb">
+  <div class="ph"><img src="${P(o[0])}" alt=""></div>
+  <div class="in"><div class="dots">${ONB.map((_, i) => `<i class="${i === V.onb ? 'on' : ''}"></i>`).join('')}</div>
+    <h2>${T(o[1], o[2])}</h2><p>${T(o[3], o[4])}</p>
+    <div class="row" style="margin-top:auto;padding-top:20px"><button class="btn sm ghost" style="background:transparent;color:#e9c4a8;box-shadow:none" data-a="onbskip">${T('تخطي', 'Skip')}</button><button class="btn" data-a="onbnext">${V.onb < 2 ? T('التالي', 'Next') : T('يلا نبدأ', 'Get started')}</button></div>
+  </div></div>`; };
+
+/* ---- customer ---- */
+const isFav = id => D.fav.includes(id);
+const dishCard = d => { const c = cook(d.cook); return `<button class="dish" data-a="dish" data-id="${d.id}"><img class="ph" src="${P(d.ph)}" alt="">
+  <span class="fav ${isFav(d.id) ? 'on' : ''}" data-a="fav" data-id="${d.id}">${I('heart')}</span>
+  ${d.tag ? `<span class="tagx chip ${d.tag === 1 ? 'o' : 'w'}" style="font-size:11px;padding:4px 10px">${d.tag === 1 ? T('الأكثر طلباً', 'Top pick') : T('اقتصادي', 'Great value')}</span>` : ''}
+  <div class="in"><h5>${N(d)}</h5><div class="by"><img src="${P(c.ph)}" alt="">${N(c)} · <span class="rate">${I('star')}${nb(d.rate)}</span></div>
+  <div class="between" style="margin-top:4px"><span class="p">${T('من', 'from')} ${M(d.price)}</span><span class="add">+</span></div></div></button>`; };
+const cookCard = c => `<button class="cookc" data-a="cook" data-id="${c.id}"><img src="${P(c.ph)}" alt=""><b>${N(c)}</b><span class="mut" style="font-size:11.5px">${N(c.area)} · ${nb(c.km)} ${T('كم', 'km')}</span><span class="rate">${I('star')}${nb(c.rate)} <span class="mut" style="font-weight:700">(${nb(c.orders)})</span></span>${c.open ? '' : `<span class="badge gr">${T('مقفول دلوقتي', 'Closed now')}</span>`}</button>`;
+const cartCount = () => D.cart.reduce((a, c) => a + c.q, 0);
+const cartSum = () => D.cart.reduce((a, c) => a + c.q * price(dish(c.d), c.s), 0);
+const cartBar = () => cartCount() ? `<div class="cartbar"><button class="btn" data-a="cart" style="justify-content:space-between">${I('cart', 's')}<span>${T('السلة', 'Cart')} · ${nb(cartCount())} ${T('طبق', 'items')}</span><span style="margin-inline-start:auto">${M(cartSum())}</span></button></div>` : '';
+const rcpCard = r => `<button class="rcp" data-a="recipe" data-id="${r.id}"><img class="ph" src="${P(r.ph)}" alt="">
+  <span class="fav ${D.favR.includes(r.id) ? 'on' : ''}" data-a="favr" data-id="${r.id}">${I('heart')}</span>
+  <span class="tagx chip">${I('video', 's')} ${T('فيديو + خطوات', 'Video + steps')}</span>
+  <div class="in"><div class="between"><h4>${N(r)}</h4><span class="rate">${I('heart')} ${nb((r.likes / 1000).toFixed(1) + 'K')}</span></div>
+  <div class="meta3"><span>${I('timer')} ${nb(r.time)} ${T('دقيقة', 'min')}</span><span>${I('fire')} ${LVL()[r.lvl]}</span><span>${I('users')} ${nb(r.serv)} ${T('أفراد', 'servings')}</span><span>${I('spark')} ${nb(r.kcal)} ${T('سعر', 'kcal')}</span></div></div></button>`;
+
+VIEWS.home = () => {
+  const list = D.dishes.filter(d => d.on && (V.cat === 'all' || d.cat === V.cat));
+  const active = D.orders.find(o => o.cust === 0 && o.st < 4);
+  const today = rcp('r7');
+  return shell(`${topbar(T('أهلاً، سارة', 'Hi, Sara'), `${I('pin', 's').replace('ic s', 'ic s" style="width:14px;height:14px;display:inline;vertical-align:-2px')} ${N(D.addr)}`, false, '', `<button class="ibtn" data-a="go" data-v="favs">${I('heart', 's')}</button>`)}
+  <main class="scr fadein">
+    <button class="inp row" data-a="go" data-v="search" style="color:var(--mut);box-shadow:var(--sh);border:0">${svg.search}<span>${T('دوّر على أكلة أو وصفة أو طباخ...', 'Search dishes, recipes or cooks...')}</span></button>
+    <div class="hero" style="margin-top:14px"><img class="bg" src="${P('hero')}" alt=""><div class="in">
+      <span class="chip o">${I('fire', 's')} ${T('خصم 20% على أول طلب', '20% off your first order')}</span>
+      <h2 style="margin-top:10px">${T('أكل بيت سخن<br>من مطبخ جنبك', 'Hot home food<br>from a kitchen near you')}</h2>
+      <p>${T('استخدم كود', 'Use code')} <b dir="ltr">BEITY20</b></p></div></div>
+    ${active ? `<button class="order" data-a="track" data-id="${active.id}" style="margin-top:14px;border:1.5px solid #ffd9bb">
+      <div class="between"><div class="row">${I('scooter', 'l')}<div><b>${T('طلبك في الطريق ليك', 'Your order is on the way')}</b><div class="mut">${N(cook(active.cook))} · #${nb(active.id)}</div></div></div><span class="chip o">${T('تتبع', 'Track')}</span></div>
+      <div class="prog" style="margin-top:10px"><i style="width:${(active.st + 1) * 20}%"></i></div></button>` : ''}
+    <div class="sec"><h3>${T('الأقسام', 'Categories')}</h3><button data-a="cat" data-c="all">${T('الكل', 'All')}</button></div>
+    <div class="cats">${CATS.map(c => `<button class="cat ${V.cat === c.id ? 'on' : ''}" data-a="cat" data-c="${c.id}"><div class="ph"><img src="${P(c.ph)}" alt=""></div>${T(c.ar, c.en)}</button>`).join('')}</div>
+    ${V.cat === 'all' ? `
+    <div class="sec"><h3>${T('الأكثر طلباً النهارده', 'Most ordered today')}</h3><button data-a="go" data-v="search">${T('عرض الكل', 'See all')}</button></div>
+    <div class="hscroll">${D.dishes.filter(d => d.tag === 1 && d.on).map(dishCard).join('')}</div>
+    <button class="plan" data-a="plan"><img src="${P('molokhia')}" alt=""><div style="position:relative;flex:1">
+      <h4>${T('باقة الغدا الأسبوعية', 'Weekly lunch plan')}</h4><p>${T('5 وجبات بيتي في الأسبوع بتتغير كل يوم، ووفر لحد 20%', '5 home meals a week, a new dish every day, save up to 20%')}</p>
+      <span class="btn sm">${I('crown', 's')} ${T('اشترك دلوقتي', 'Subscribe')}</span></div></button>
+    <div class="sec"><h3>${T('طباخين مميزين جنبك', 'Top cooks near you')}</h3></div>
+    <div class="hscroll">${D.cooks.filter(c => c.ok).map(cookCard).join('')}</div>
+    <div class="sec"><h3>${T('وصفة النهارده', 'Recipe of the day')}</h3><button data-a="go" data-v="recipes">${T('كل الوصفات', 'All recipes')}</button></div>
+    <button class="rday" data-a="recipe" data-id="${today.id}"><img src="${P('recipeday')}" alt=""><div class="in"><span class="chip">${I('book', 's')} ${T('اطبخها بنفسك', 'Cook it yourself')}</span><h2 style="font-size:20px;font-weight:800;margin-top:8px">${N(today)}</h2>
+      <div class="meta3" style="color:#e3f5ea"><span>${I('timer')} ${nb(today.time)} ${T('دقيقة', 'min')}</span><span>${I('fire')} ${LVL()[today.lvl]}</span><span>${I('users')} ${nb(today.serv)} ${T('أفراد', 'servings')}</span></div></div></button>` : ''}
+    <div class="sec"><h3>${V.cat === 'all' ? T('أكل بيتي متاح دلوقتي', 'Home food available now') : T(CATS.find(c => c.id === V.cat).ar, CATS.find(c => c.id === V.cat).en)}</h3><span class="mut">${nb(list.length)} ${T('أكلة', 'dishes')}</span></div>
+    <div class="dgrid">${list.map(dishCard).join('') || ''}</div>
+    ${list.length ? '' : `<div class="empty">${I('plate', 'xl')}${T('مفيش أكلات هنا لسه', 'No dishes here yet')}</div>`}
+  </main>${cartBar()}`);
+};
+
+VIEWS.dish = () => {
+  const d = dish(V.dish), c = cook(d.cook), p = price(d, V.size);
+  const r = D.recipes.find(x => x.dish === d.id && x.ok);
+  return shell(`<div class="scr fadein" style="padding-bottom:120px"><div class="dhead"><img class="bg" src="${P(d.ph)}" alt=""><button class="ibtn back" data-a="go" data-v="${V.from || 'home'}">${svg.back}</button><span class="fav ${isFav(d.id) ? 'on' : ''}" data-a="fav" data-id="${d.id}">${I('heart')}</span></div>
+  <div class="dsheet">
+    <div class="between"><h2 style="font-size:22px;font-weight:800;line-height:1.35">${N(d)}</h2></div>
+    <div class="meta3"><span>${I('star')} ${nb(d.rate)} (${nb(d.n)})</span><span>${I('timer')} ${nb(d.time)} ${T('دقيقة', 'min')}</span><span>${I('fire')} ${nb(d.kcal)} ${T('سعر للفرد', 'kcal / person')}</span></div>
+    <p style="margin-top:10px;line-height:1.8;font-size:14px">${N(d.desc)}</p>
+    <button class="cookrow" data-a="cook" data-id="${c.id}"><img src="${P(c.ph)}" alt=""><div style="flex:1"><b>${N(c)}</b> <span class="verified">${I('shield')} ${T('شهادة صحية', 'Health cert')}</span><div class="mut">${N(c.area)} · ${nb(c.km)} ${T('كم', 'km')} · ★ ${nb(c.rate)}</div></div>${svg.back.replace('class="flip"', 'class="flip" style="transform:scaleX(-1)"')}</button>
+    <div class="note">${I('clock')}${T(`باقي ${d.left} طبق النهارده، والطبخ بيبدأ أول ما تأكد`, `${d.left} portions left today. Cooking starts once you order`)}</div>
+    <div class="sec" style="margin:18px 2px 4px"><h3 style="font-size:15px">${T('الحجم', 'Size')}</h3></div>
+    <div class="sizes">${SIZES.map((s, i) => `<button class="${V.size === i ? 'on' : ''}" data-a="size" data-i="${i}">${T(s[0], s[1])}<small>${M(price(d, i))}</small></button>`).join('')}</div>
+    <label class="field"><span>${T('ملاحظات للطباخ (اختياري)', 'Note for the cook (optional)')}</span><input class="inp" placeholder="${T('مثلاً: من غير شطة، ملح خفيف', 'e.g. no chili, light salt')}"></label>
+    ${r ? `<button class="cookrow" data-a="recipe" data-id="${r.id}">${I('book', 'l')}<div style="flex:1"><b>${T('عايز تطبخها بنفسك؟', 'Want to cook it yourself?')}</b><div class="mut">${T('شوف الوصفة خطوة بخطوة', 'See the step by step recipe')}</div></div></button>` : ''}
+  </div></div>
+  <div class="cartbar" style="bottom:18px"><div class="row"><div class="qty" style="background:#fff;padding:6px;border-radius:16px;box-shadow:var(--sh)"><button data-a="dq" data-d="-1">−</button><b class="num">${V.qty}</b><button data-a="dq" data-d="1">+</button></div>
+  <button class="btn" data-a="addcart">${T('ضيف للسلة', 'Add to cart')} · ${M(p * V.qty)}</button></div></div>`, { noTabs: 1 });
+};
+
+VIEWS.cook = () => {
+  const c = cook(V.cook), ds = D.dishes.filter(d => d.cook === c.id && d.on), rs = D.recipes.filter(r => r.by === c.id && r.ok);
+  return shell(`<div class="scr fadein"><div class="storehead"><img src="${P(c.ph)}" alt=""><button class="ibtn back" data-a="go" data-v="home">${svg.back}</button>
+    <div class="in"><span class="verified" style="background:rgba(255,255,255,.9)">${I('shield')} ${T('مطبخ متأكد وشهادة صحية', 'Verified kitchen, health certificate')}</span><h2 style="font-size:24px;font-weight:800;margin-top:6px">${N(c)}</h2><p style="font-size:13px;color:#f7dcc8">${N(c.area)} · ${c.open ? T('بيستقبل طلبات دلوقتي', 'Taking orders now') : T('مقفول دلوقتي، تقدر تطلب لبكرة', 'Closed now, pre-order for tomorrow')}</p></div></div>
+    <div class="stats3"><div><b>★ ${nb(c.rate)}</b><small>${T('التقييم', 'Rating')}</small></div><div><b>${nb(c.orders)}</b><small>${T('طلب', 'orders')}</small></div><div><b>${nb(c.km)} ${T('كم', 'km')}</b><small>${T('المسافة', 'Distance')}</small></div></div>
+    <p class="card" style="margin-top:12px;line-height:1.8;font-size:14px">${N(c.bio)}</p>
+    <div class="sec"><h3>${T('المنيو', 'Menu')}</h3><span class="mut">${nb(ds.length)} ${T('أكلة', 'dishes')}</span></div>
+    <div class="dgrid">${ds.map(dishCard).join('')}</div>
+    ${rs.length ? `<div class="sec"><h3>${T('وصفات من مطبخها', 'Recipes from this kitchen')}</h3></div>${rs.map(rcpCard).join('')}` : ''}
+  </div>${cartBar()}`);
+};
+
+VIEWS.search = () => shell(`${topbar(T('بحث', 'Search'), '', false, backBtn('home'), '<span style="width:42px"></span>')}<main class="scr fadein">
+  <div class="inp row" style="box-shadow:var(--sh);border:0">${svg.search}<input id="q" style="border:0;outline:0;flex:1;background:none;height:100%" placeholder="${T('ملوخية، محشي، كفتة، عدس...', 'Molokhia, mahshi, kofta, lentils...')}" value="${V.q}"></div>
+  <div class="fchips" style="margin-top:12px">${[T('ملوخية', 'Molokhia'), T('محشي', 'Mahshi'), T('حلويات', 'Desserts'), T('سمك', 'Fish'), T('دايت', 'Diet')].map(s => `<button class="fchip" data-a="qset" data-t="${s}">${s}</button>`).join('')}</div>
+  <div id="sres">${searchRes()}</div></main>${cartBar()}`);
+function searchRes() {
+  const q = V.q.trim().toLowerCase();
+  const m = o => !q || (o.ar + ' ' + o.en).toLowerCase().includes(q) || (q.includes('دايت') || q.includes('diet')) && (o.cat === 'healthy') || (q.includes('حلو') || q.includes('dessert')) && o.cat === 'sweets' || (q.includes('سمك') || q.includes('fish')) && o.cat === 'sea';
+  const ds = D.dishes.filter(d => d.on && m(d)), rs = D.recipes.filter(r => r.ok && m(r)), cs = D.cooks.filter(c => c.ok && q && (c.ar + c.en).toLowerCase().includes(q));
+  return `${cs.length ? `<div class="sec"><h3>${T('طباخين', 'Cooks')}</h3></div><div class="hscroll">${cs.map(cookCard).join('')}</div>` : ''}
+  <div class="sec"><h3>${T('أكلات جاهزة', 'Ready dishes')}</h3><span class="mut">${nb(ds.length)}</span></div><div class="dgrid">${ds.map(dishCard).join('')}</div>
+  <div class="sec"><h3>${T('وصفات', 'Recipes')}</h3><span class="mut">${nb(rs.length)}</span></div>${rs.map(rcpCard).join('')}
+  ${!ds.length && !rs.length ? `<div class="empty">${I('search', 'xl')}${T('مفيش نتايج، جرب كلمة تانية', 'No results, try another word')}</div>` : ''}`;
+}
+
+VIEWS.favs = () => shell(`${topbar(T('المفضلة', 'Favorites'), '', false, backBtn('home'), '<span style="width:42px"></span>')}<main class="scr fadein">
+  <div class="seg">${[['d', 'أكلات', 'Dishes'], ['r', 'وصفات', 'Recipes']].map(x => `<button class="${V.fseg === x[0] ? 'on' : ''}" data-a="fseg" data-s="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  <div style="margin-top:14px">${V.fseg === 'd' ? `<div class="dgrid">${D.fav.map(dish).filter(Boolean).map(dishCard).join('')}</div>` : D.favR.map(rcp).filter(Boolean).map(rcpCard).join('')}
+  ${(V.fseg === 'd' ? D.fav.filter(dish).length : D.favR.length) ? '' : `<div class="empty">${I('heart', 'xl')}${T('لسه مفيش حاجة في المفضلة', 'Nothing saved yet')}</div>`}</div></main>${cartBar()}`);
+
+VIEWS.recipes = () => {
+  const list = D.recipes.filter(r => r.ok && (V.rcat === 'all' || (V.rcat === 'quick' ? r.time <= 45 : r.cat === V.rcat)));
+  return shell(`${topbar(T('الوصفات', 'Recipes'), T('اطبخ أكل بيتي بنفسك خطوة بخطوة', 'Cook home food yourself, step by step'), false, '', `<button class="ibtn" data-a="shoplist">${I('note', 's')}${D.shop.length ? '<i class="dot"></i>' : ''}</button>`)}
+  <main class="scr fadein">
+    <button class="inp row" data-a="go" data-v="search" style="color:var(--mut);box-shadow:var(--sh);border:0">${svg.search}<span>${T('دور على وصفة...', 'Search recipes...')}</span></button>
+    <div class="fchips" style="margin-top:12px">${RCATS.map(c => `<button class="fchip ${V.rcat === c[0] ? 'on' : ''}" data-a="rcat" data-c="${c[0]}">${I(c[3])}${T(c[1], c[2])}</button>`).join('')}</div>
+    <button class="cookrow" data-a="go" data-v="assist" style="margin-top:10px;background:linear-gradient(135deg,#fff3e6,#fff)">${I('robot', 'l')}<div style="flex:1"><b>${T('عندك إيه في التلاجة؟', 'What is in your fridge?')}</b><div class="mut">${T('قول للشيف الذكي وهيقترح عليك وصفة', 'Tell the AI chef and get a recipe idea')}</div></div></button>
+    <div style="margin-top:14px">${list.map(rcpCard).join('')}</div>
+  </main>${cartBar()}`);
+};
+
+VIEWS.recipe = () => {
+  const r = rcp(V.rcp), k = (V.serv || r.serv) / r.serv, c = cook(r.by);
+  return shell(`<div class="scr fadein" style="padding-bottom:110px"><div class="dhead"><img class="bg" src="${P(r.ph)}" alt=""><button class="ibtn back" data-a="go" data-v="${V.rfrom || 'recipes'}">${svg.back}</button><span class="fav ${D.favR.includes(r.id) ? 'on' : ''}" data-a="favr" data-id="${r.id}">${I('heart')}</span></div>
+  <div class="dsheet">
+    <h2 style="font-size:22px;font-weight:800">${N(r)}</h2>
+    <div class="meta3"><span>${I('timer')} ${nb(r.time)} ${T('دقيقة', 'min')}</span><span>${I('fire')} ${LVL()[r.lvl]}</span><span>${I('spark')} ${nb(r.kcal)} ${T('سعر للفرد', 'kcal each')}</span><span>${I('heart')} ${nb(r.likes)}</span></div>
+    ${c ? `<button class="cookrow" data-a="cook" data-id="${c.id}"><img src="${P(c.ph)}" alt=""><div style="flex:1"><div class="mut" style="font-size:11.5px">${T('وصفة من مطبخ', 'Recipe by')}</div><b>${N(c)}</b></div><span class="chip g">${I('video', 's')} ${T('فيديو', 'Video')}</span></button>` : ''}
+    <div class="between" style="margin-top:18px"><h3 style="font-size:17px;font-weight:800">${T('المقادير', 'Ingredients')}</h3><div class="serv"><button data-a="serv" data-d="-1">−</button><b class="num">${V.serv || r.serv}</b><button data-a="serv" data-d="1">+</button><span class="mut" style="padding-inline-end:6px">${T('أفراد', 'people')}</span></div></div>
+    <div class="card list ings" style="margin-top:10px">${r.ing.map((g, i) => `<button class="li ${V.got.includes(i) ? 'got' : ''}" data-a="got" data-i="${i}" style="width:100%;text-align:start">${I(g[0])}<div><b>${T(g[1], g[2])}</b><div class="mut"><bdi>${fmtQ(g[3] * k)}</bdi> ${T(g[4], g[5])}</div></div><span class="ck">✓</span></button>`).join('')}</div>
+    <button class="btn line" style="margin-top:10px" data-a="addshop">${I('note', 's')} ${T('ضيف الناقص لقائمة المشتريات', 'Add missing to shopping list')}</button>
+    <h3 style="font-size:17px;font-weight:800;margin-top:20px">${T('طريقة التحضير', 'Method')}</h3>
+    <div class="card" style="margin-top:10px;padding:6px 14px">${r.steps.map((s, i) => `<div class="stp"><i>${nb(i + 1)}</i><div><p>${T(s[0], s[1])}</p>${s[2] ? `<span class="badge o" style="margin-top:4px;display:inline-block">${I('timer', 's').replace('ic s', 'ic s" style="width:14px;height:14px;display:inline;vertical-align:-2px')} ${nb(s[2])} ${T('دقيقة', 'min')}</span>` : ''}</div></div>`).join('')}</div>
+    ${r.dish ? `<button class="cookrow" data-a="dish" data-id="${r.dish}">${I('scooter', 'l')}<div style="flex:1"><b>${T('مش فاضي تطبخ؟', 'No time to cook?')}</b><div class="mut">${T('اطلبها جاهزة من', 'Order it ready from')} ${N(cook(dish(r.dish).cook))} · ${M(dish(r.dish).price)}</div></div></button>` : ''}
+  </div></div>
+  <div class="cartbar" style="bottom:18px"><button class="btn" data-a="startcook">${svg.play} ${T('ابدأ الطبخ خطوة بخطوة', 'Start cooking mode')}</button></div>`, { noTabs: 1 });
+};
+
+VIEWS.cookmode = () => {
+  const r = rcp(V.rcp), s = r.steps[V.step], last = V.step === r.steps.length - 1;
+  const mm = Math.floor(V.tLeft / 60), ss = V.tLeft % 60;
+  return `<div class="cm fadein"><div class="between"><button class="ibtn" style="background:rgba(255,255,255,.1);color:#fff;box-shadow:none" data-a="exitcook">${svg.close}</button><b>${N(r)}</b><span style="width:42px"></span></div>
+  <div class="prog"><i style="width:${(V.step + 1) / r.steps.length * 100}%;background:linear-gradient(90deg,var(--lime),var(--o2))"></i></div>
+  <div class="ph"><img src="${P(r.ph)}" alt=""></div>
+  <div class="num" style="margin-top:18px">${T('الخطوة', 'Step')} ${nb(V.step + 1)} ${T('من', 'of')} ${nb(r.steps.length)}</div>
+  <h2>${T(s[0], s[1])}</h2>
+  ${s[2] ? `<div class="bigt">${I('timer', 'l')}<div style="flex:1"><div class="mut" style="color:#e9c4a8">${T('تايمر الخطوة', 'Step timer')}</div><div class="v num" id="tval">${nb(String(mm).padStart(2, '0') + ':' + String(ss).padStart(2, '0'))}</div></div><button class="ibtn" style="width:56px;height:56px;border-radius:18px;background:var(--o);color:#fff" data-a="ttoggle">${V.tRun ? svg.pause : svg.play}</button></div>` : ''}
+  <div class="row" style="margin-top:auto;padding-top:24px">${V.step ? `<button class="btn ghost" style="width:auto;padding:0 22px" data-a="cstep" data-d="-1">${T('السابقة', 'Back')}</button>` : ''}<button class="btn" data-a="${last ? 'donecook' : 'cstep'}" data-d="1">${last ? T('خلصت، بالهنا والشفا', 'Done, enjoy!') : T('الخطوة الجاية', 'Next step')}</button></div></div>`;
+};
+function runTimer() {
+  V.timers.push(setInterval(() => { if (!V.tRun) return; V.tLeft = Math.max(0, V.tLeft - 1); const el = $('#tval'); if (el) el.innerHTML = nb(String(Math.floor(V.tLeft / 60)).padStart(2, '0') + ':' + String(V.tLeft % 60).padStart(2, '0')); if (!V.tLeft) { V.tRun = 0; stopTimers(); toast(T('التايمر خلص!', 'Timer done!'), 'clock'); render(1); } }, 1000));
+}
+
+VIEWS.checkout = () => {
+  const sub = cartSum(), cooks = [...new Set(D.cart.map(c => dish(c.d).cook))], fee = D.baseFee + (cooks.length - 1) * 10;
+  const disc = D.coupon === 'BEITY20' ? Math.min(60, Math.round(sub * .2)) : D.coupon === 'WELCOME' ? 30 : D.coupon === 'FAMILY50' ? 50 : 0;
+  const total = sub + fee - disc;
+  const slots = [[T('بكرة', 'Tomorrow'), '13:00 - 14:00'], [T('بكرة', 'Tomorrow'), '15:00 - 16:00'], [T('بكرة', 'Tomorrow'), '19:00 - 20:00'], [T('الخميس', 'Thursday'), '14:00 - 15:00']];
+  return shell(`${topbar(T('تأكيد الطلب', 'Checkout'), '', false, backBtn('home'), '<span style="width:42px"></span>')}<main class="scr fadein" style="padding-bottom:120px">
+  <div class="card list">${D.cart.map((c, i) => { const d = dish(c.d); return `<div class="li"><img class="av" src="${P(d.ph)}" style="width:54px;height:54px;border-radius:16px" alt=""><div style="flex:1;min-width:0"><b style="font-size:14px">${N(d)}</b><div class="mut">${T(SIZES[c.s][0], SIZES[c.s][1])} · ${N(cook(d.cook))}</div><div class="b" style="color:var(--o);font-size:13px">${M(price(d, c.s) * c.q)}</div></div><div class="qty"><button data-a="cq" data-i="${i}" data-d="-1">−</button><b class="num">${c.q}</b><button data-a="cq" data-i="${i}" data-d="1">+</button></div></div>`; }).join('')}</div>
+  <div class="sec" style="margin:18px 2px 8px"><h3 style="font-size:15px">${T('ميعاد التوصيل', 'Delivery time')}</h3></div>
+  <div class="seg">${[[0, 'في أقرب وقت', 'As soon as possible'], [1, 'حدد ميعاد', 'Schedule']].map(x => `<button class="${V.when === x[0] ? 'on' : ''}" data-a="when" data-w="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  ${V.when ? `<div class="slots">${slots.map((s, i) => `<button class="${V.slot === i ? 'on' : ''}" data-a="slot" data-i="${i}">${s[0]}<br>${nb(s[1])}</button>`).join('')}</div>` : `<div class="note">${I('timer')}${T('الطبخ بيبدأ فوراً، والتوصيل خلال 60 إلى 90 دقيقة', 'Cooking starts right away, delivery in 60 to 90 minutes')}</div>`}
+  <button class="opt" style="margin-top:12px" data-a="addr">${I('pin')}<div><b>${T('التوصيل لـ', 'Deliver to')}</b><small>${N(D.addr)}</small></div></button>
+  <div class="sec" style="margin:18px 2px 4px"><h3 style="font-size:15px">${T('طريقة الدفع', 'Payment method')}</h3></div>
+  ${PAYS.filter(x => D.payOn[x[0]]).map(x => `<button class="opt ${V.pay === x[0] ? 'on' : ''}" data-a="pay" data-p="${x[0]}">${I(x[1])}<div><b>${T(x[2], x[3])}</b>${x[4] ? `<small>${x[0] === 'valu' ? T(`قسط من ${Math.ceil(total / 6)} ج.م في الشهر`, `From ${Math.ceil(total / 6)} EGP a month`) : T(x[4], x[5])}</small>` : ''}</div><i class="rd"></i></button>`).join('')}
+  <div class="sec" style="margin:18px 2px 0"><h3 style="font-size:15px">${T('كوبون خصم', 'Coupon')}</h3></div>
+  <div class="coupon"><input class="inp" id="cpn" placeholder="BEITY20" value="${D.coupon || ''}"><button class="btn sm" data-a="cpn">${D.coupon ? T('إلغاء', 'Remove') : T('تطبيق', 'Apply')}</button></div>
+  ${D.coupon ? `<div class="note" style="background:#e3f5ea;border-color:#9fd8b6;color:var(--g)">${I('gift')}${T('تم تطبيق الكود', 'Code applied')} <b dir="ltr">${D.coupon}</b></div>` : ''}
+  <div class="card sumc" style="margin-top:14px">
+    <div class="between"><span class="mut">${T('الأكل', 'Food')}</span><span>${M(sub)}</span></div>
+    <div class="between"><span class="mut">${T('التوصيل', 'Delivery')}${cooks.length > 1 ? ` (${nb(cooks.length)} ${T('مطابخ', 'kitchens')})` : ''}</span><span>${M(fee)}</span></div>
+    ${disc ? `<div class="between" style="color:var(--g2)"><span>${T('الخصم', 'Discount')}</span><span>−${M(disc)}</span></div>` : ''}
+    <div class="between" style="margin-top:10px;font-size:17px"><b>${T('الإجمالي', 'Total')}</b><b>${M(total)}</b></div></div>
+  </main><div class="cartbar" style="bottom:18px"><button class="btn" data-a="place">${T('اطلب دلوقتي', 'Place order')} · ${M(total)}</button></div>`, { noTabs: 1 });
+};
+
+function mapSVG() {
+  return `<svg viewBox="0 0 360 250" preserveAspectRatio="xMidYMid slice">
+  <rect width="360" height="250" fill="#f3ece2"/>
+  <path d="M0 210 Q120 180 200 215 T360 196 V250 H0Z" fill="#d6e8f2"/>
+  ${[[20, 20, 70, 50], [110, 15, 60, 40], [190, 25, 80, 45], [290, 10, 60, 60], [30, 95, 55, 45], [230, 100, 50, 40], [300, 100, 50, 50], [120, 110, 70, 30]].map(r => `<rect x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="8" fill="#eadfd2"/>`).join('')}
+  <circle cx="95" cy="160" r="16" fill="#d3e6cc"/><circle cx="270" cy="70" r="12" fill="#d3e6cc"/>
+  <path d="M0 80 H360 M100 0 V250 M280 0 V250 M0 155 Q180 140 360 160" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path id="route" d="M60 70 H100 V150 Q180 142 220 148 Q262 152 280 150 V95 H320" stroke="#e8562a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+  <g transform="translate(60 70)"><circle r="17" fill="#fff" stroke="#2fae66" stroke-width="3"/><image href="img/chef.webp" x="-12" y="-12" width="24" height="24"/></g>
+  <g transform="translate(320 95)"><circle r="20" fill="rgba(232,86,42,.25)"><animate attributeName="r" values="12;24;12" dur="2s" repeatCount="indefinite"/></circle><circle r="14" fill="#fff" stroke="#e8562a" stroke-width="3"/><image href="img/home.webp" x="-10" y="-10" width="20" height="20"/></g>
+  <g id="runner"><circle r="15" fill="#fff" stroke="#2a1209" stroke-width="3"/><image href="img/scooter.webp" x="-11" y="-11" width="22" height="22"/></g>
+  </svg>`;
+}
+function startMap() {
+  const path = $('#route'), r = $('#runner'); if (!path || !r) return;
+  const o = D.orders.find(x => x.id === V.track) || D.orders[0];
+  const L = path.getTotalLength(); const base = Math.min(o.st, 4) / 4;
+  const t0 = performance.now();
+  const step = now => { const f = o.st >= 4 ? 1 : o.st < 2 ? 0 : Math.min(base + ((now - t0) / 9000) % 1 * 0.25, 0.98); const p = path.getPointAtLength(L * f); r.setAttribute('transform', `translate(${p.x} ${p.y})`); V.raf = requestAnimationFrame(step); };
+  V.raf = requestAnimationFrame(step);
+}
+VIEWS.track = () => {
+  const o = D.orders.find(x => x.id === V.track), c = cook(o.cook), v = drv(o.drv || 'v1');
+  const steps = [['check', 'الطباخ أكد الطلب', 'Cook confirmed', 'ماما بدأت تجهز المكونات', 'Ingredients being prepared'], ['pot', 'بيتطبخ دلوقتي', 'Cooking now', 'أكل طازة بيتعمل مخصوص ليك', 'Freshly cooked just for you'], ['bags', 'اتغلف واستلمه المندوب', 'Packed and picked up', 'في علب حرارية عشان يوصل سخن', 'In thermal boxes to stay hot'], ['scooter', 'في الطريق ليك', 'On the way', 'المندوب جاي على العنوان', 'Driver heading to you'], ['home', 'وصل بالهنا والشفا', 'Delivered, enjoy!', '', '']];
+  return shell(`${topbar(T('تتبع الطلب', 'Track order') + ` #${nb(o.id)}`, '', false, backBtn('orders'), '<span style="width:42px"></span>')}<main class="scr fadein">
+  <div class="map">${mapSVG()}<span class="lbl chip w">${I('pin', 's')} ${T('مباشر', 'Live')}</span>
+    <div class="eta">${I('timer', 'l')}<div style="flex:1"><div style="font-size:12px;color:#e9c4a8">${T('الوصول المتوقع', 'Estimated arrival')}</div><div class="v num">${o.st >= 4 ? T('وصل', 'Arrived') : nb(['75', '45', '25', '12'][o.st]) + ' ' + T('دقيقة', 'min')}</div></div>${stBadge(o.st)}</div></div>
+  <div class="card" style="margin-top:14px"><div class="steps">${steps.map((s, i) => `<div class="step ${i < o.st ? 'done' : i === o.st ? 'cur' : ''}"><span class="bul">${i < o.st ? '✓' : nb(i + 1)}</span><div><b>${T(s[1], s[2])}</b>${s[3] ? `<p>${T(s[3], s[4])}</p>` : ''}</div></div>`).join('')}</div></div>
+  <div class="card row" style="margin-top:12px"><img class="avatar" src="${P(c.ph)}" alt=""><div style="flex:1"><div class="mut" style="font-size:11.5px">${T('الطباخ', 'Cook')}</div><b>${N(c)}</b></div><button class="ibtn" data-a="callk">${I('chat', 's')}</button></div>
+  ${o.st >= 2 ? `<div class="card row" style="margin-top:10px"><img class="avatar" src="${P('driver')}" alt=""><div style="flex:1"><div class="mut" style="font-size:11.5px">${T('المندوب', 'Driver')}</div><b>${N(v)}</b> <span class="rate">★ ${nb(v.rate)}</span></div><button class="ibtn" data-a="calld" style="background:var(--g2);color:#fff">${svg.phone}</button></div>` : ''}
+  <div class="card" style="margin-top:10px">${o.items.map(it => { const d = dish(it[0]); return `<div class="between" style="padding:4px 0"><span>${nb(it[2])} × ${N(d)} <span class="mut">(${T(SIZES[it[1]][0], SIZES[it[1]][1])})</span></span><span>${M(price(d, it[1]) * it[2])}</span></div>`; }).join('')}
+  <div class="between" style="margin-top:8px;border-top:1px solid var(--line);padding-top:8px"><b>${T('الإجمالي', 'Total')}</b><b>${M(o.total)}</b></div><div class="mut" style="margin-top:4px">${T(PAYS.find(p => p[0] === o.pay)[2], PAYS.find(p => p[0] === o.pay)[3])}</div></div>
+  ${o.st < 4 ? `<button class="btn line" style="margin-top:12px" data-a="advance" data-id="${o.id}">${T('(تجربة) حرّك حالة الطلب', '(Demo) Move order status')}</button>` : !o.rated ? `<button class="btn" style="margin-top:12px" data-a="rate" data-id="${o.id}">${T('قيّم الأكل', 'Rate the food')}</button>` : ''}
+  </main>`);
+};
+
+VIEWS.orders = () => {
+  const mine = D.orders.filter(o => o.cust === 0 && (V.ostat === 'all' || (V.ostat === 'act' ? o.st < 4 : o.st === 4)));
+  return shell(`${topbar(T('طلباتي', 'My orders'))}<main class="scr fadein">
+  <div class="seg">${[['all', 'الكل', 'All'], ['act', 'الحالية', 'Active'], ['done', 'السابقة', 'Past']].map(x => `<button class="${V.ostat === x[0] ? 'on' : ''}" data-a="ostat" data-s="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  <div style="margin-top:14px">${mine.map(o => { const d = dish(o.items[0][0]), c = cook(o.cook); return `<button class="order" data-a="track" data-id="${o.id}"><div class="row"><img src="${P(d.ph)}" style="width:58px;height:58px;border-radius:16px;object-fit:cover" alt=""><div style="flex:1;min-width:0"><div class="between"><b>${N(c)}</b>${stBadge(o.st)}</div><div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${o.items.map(it => N(dish(it[0]))).join('، ')}</div><div class="mut">#${nb(o.id)} · ${tLabel(o.t)} · ${M(o.total)}</div>
+    ${o.rated ? `<div style="font-size:13px;color:#f5a623;margin-top:2px">${'★'.repeat(o.rated)}<span style="color:#e6d9cf">${'★'.repeat(5 - o.rated)}</span></div>` : ''}</div></div>
+    ${o.st === 4 ? `<div class="row" style="margin-top:10px"><span class="btn sm line" data-a="reorder" data-id="${o.id}" style="flex:1">${T('اطلب تاني', 'Reorder')}</span>${!o.rated ? `<span class="btn sm" data-a="rate" data-id="${o.id}" style="flex:1">${T('قيّم', 'Rate')}</span>` : ''}</div>` : ''}</button>`; }).join('') || `<div class="empty">${I('receipt', 'xl')}${T('مفيش طلبات هنا', 'No orders here')}</div>`}</div></main>`);
+};
+
+VIEWS.assist = () => {
+  if (!D.msgs.length) D.msgs.push({ me: 0, t: T('أهلاً! أنا الشيف الذكي بتاع أكل بيتي 👩‍🍳 قولي عندك إيه في التلاجة وأنا أقترح عليك وصفة، أو قولي نفسك في إيه وأنا أطلبهولك من أقرب مطبخ.', 'Hi! I am the Akl Beity AI chef 👩‍🍳 Tell me what is in your fridge and I will suggest a recipe, or tell me what you crave and I will order it from the nearest kitchen.') });
+  return shell(`${topbar(T('الشيف الذكي', 'AI chef'), T('بيرد في ثانية', 'Replies instantly'))}<main class="scr fadein" style="padding-bottom:190px">
+  <div class="chat">${D.msgs.map(m => `<div class="msg ${m.me ? 'me' : 'bot'}">${m.t}</div>`).join('')}${V.typing ? '<div class="msg bot typing"><i></i><i></i><i></i></div>' : ''}<span id="chatEnd"></span></div>
+  <div class="sugg">${[T('عندي فراخ وبطاطس', 'I have chicken and potatoes'), T('أكلة سريعة في نص ساعة', 'A quick meal in 30 min'), T('اطلبلي ملوخية', 'Order me molokhia'), T('عايز أكل دايت', 'Something healthy'), T('فين طلبي؟', 'Where is my order?')].map(s => `<button data-a="sugg" data-t="${s}">${s}</button>`).join('')}</div></main>
+  <div class="composer"><input class="inp" id="chatIn" placeholder="${T('اكتب رسالتك...', 'Type a message...')}"><button class="ibtn" style="width:50px;height:50px;background:var(--o);color:#fff;border-radius:16px" data-a="chat">${svg.send}</button></div>`);
+};
+const rLink = r => `<button data-a="recipe" data-id="${r.id}"><img src="${P(r.ph)}" alt=""><span>${N(r)}<small>${nb(r.time)} ${T('دقيقة', 'min')} · ${LVL()[r.lvl]}</small></span></button>`;
+const dLink = d => `<button data-a="dish" data-id="${d.id}"><img src="${P(d.ph)}" alt=""><span>${N(d)}<small>${N(cook(d.cook))} · ${M(d.price)}</small></span></button>`;
+function botReply(q) {
+  const s = q.toLowerCase();
+  const has = (...w) => w.some(x => s.includes(x));
+  if (has('فين', 'تتبع', 'where', 'track')) { const a = D.orders.find(o => o.cust === 0 && o.st < 4); return a ? T(`طلبك #${a.id} حالته دلوقتي: <b>${STATUS()[a.st]}</b>.<div class="botcards"><button data-a="track" data-id="${a.id}">${I('scooter', 'l')}<span>تابع على الخريطة<small>لحظة بلحظة</small></span></button></div>`, `Order #${a.id} is now: <b>${STATUS()[a.st]}</b>.<div class="botcards"><button data-a="track" data-id="${a.id}">${I('scooter', 'l')}<span>Track on the map<small>Live</small></span></button></div>`) : T('مفيش طلبات شغالة دلوقتي. نفسك في إيه؟', 'No active orders. What are you craving?'); }
+  if (has('اطلب', 'order', 'هات', 'عايز آكل')) {
+    const d = D.dishes.find(x => x.on && (s.includes(x.ar.split(' ')[0]) || s.includes(x.en.split(' ')[0].toLowerCase()))) || dish('d1');
+    D.cart.push({ d: d.id, s: 1, q: 1 }); save();
+    return T(`تمام! ضفتلك <b>${d.ar}</b> (فردين) من <b>${cook(d.cook).ar}</b> في السلة. تقدر تأكد الطلب من زرار السلة تحت.`, `Done! I added <b>${d.en}</b> (2 people) from <b>${cook(d.cook).en}</b> to your cart. Confirm it from the cart button below.`);
+  }
+  if (has('عروض', 'خصم', 'offer', 'promo', 'كوبون')) return T('عندنا كود <b dir="ltr">BEITY20</b> خصم 20% لحد 60 ج.م، و <b dir="ltr">WELCOME</b> خصم 30 ج.م على أول طلب.', 'Use <b dir="ltr">BEITY20</b> for 20% off up to 60 EGP, and <b dir="ltr">WELCOME</b> for 30 EGP off your first order.');
+  if (has('دايت', 'صحي', 'diet', 'health', 'سعرات')) { const ds = D.dishes.filter(d => d.cat === 'healthy' || d.cat === 'soup'); return T('دي أكلات خفيفة وسعراتها محسوبة:', 'Light meals with counted calories:') + `<div class="botcards">${ds.map(dLink).join('')}</div>`; }
+  if (has('سريع', 'نص ساعة', 'quick', 'fast', '30')) { const rs = D.recipes.filter(r => r.ok && r.time <= 45); return T('وصفات تخلص في أقل من 45 دقيقة:', 'Recipes ready in under 45 minutes:') + `<div class="botcards">${rs.map(rLink).join('')}</div>`; }
+  const map = [[['فراخ', 'chicken'], ['r8', 'r1']], [['لحمة', 'لحم', 'beef', 'meat'], ['r7', 'r4']], [['عدس', 'lentil'], ['r5', 'r3']], [['رز', 'أرز', 'rice'], ['r3', 'r2']], [['مكرونة', 'pasta'], ['r4', 'r3']], [['بطاطس', 'potato'], ['r8']], [['لبن', 'milk', 'حلو', 'sweet'], ['r6']], [['ملوخية', 'molokhia'], ['r1']], [['كوسة', 'فلفل', 'محشي', 'zucchini', 'pepper'], ['r2']]];
+  const hits = [...new Set(map.filter(m => m[0].some(w => s.includes(w))).flatMap(m => m[1]))].map(rcp).filter(r => r && r.ok);
+  if (hits.length) return T('بالمكونات دي تقدر تعمل:', 'With those ingredients you can make:') + `<div class="botcards">${hits.slice(0, 3).map(rLink).join('')}</div>` + T('ولو مش فاضي تطبخ، أطلبهالك جاهزة؟', 'No time to cook? I can order it ready for you.');
+  return T('قولي المكونات اللي عندك، مثلاً: "عندي فراخ ورز"، أو قولي "اطلبلي محشي".', 'Tell me your ingredients, e.g. "I have chicken and rice", or say "order me mahshi".');
+}
+
+/* ---- cook (home kitchen) ---- */
+const ME_COOK = 'c1';
+VIEWS.kdash = () => {
+  const c = cook(ME_COOK), job = D.orders.find(o => o.id === D.kJobs[0]);
+  const act = D.orders.filter(o => o.cook === ME_COOK && o.st >= 1 && o.st < 3);
+  const mine = D.dishes.filter(d => d.cook === ME_COOK);
+  return shell(`${topbar(T('أهلاً، ماما سعاد', 'Hi, Mama Soad'), T('مطبخ ماما سعاد · مدينة نصر', 'Mama Soad Kitchen · Nasr City'))}<main class="scr fadein">
+  <button class="online ${D.kitchenOpen ? 'on' : ''}" data-a="kopen" style="width:100%;text-align:start">${I('chef', 'l')}<div style="flex:1"><b>${D.kitchenOpen ? T('المطبخ مفتوح وبيستقبل طلبات', 'Kitchen open for orders') : T('المطبخ مقفول', 'Kitchen closed')}</b><div class="mut">${T('من 11 الصبح لـ 9 بالليل', '11 AM to 9 PM')}</div></div><span class="toggle ${D.kitchenOpen ? 'on' : ''}"></span></button>
+  ${job ? `<div class="offer" style="margin-top:14px"><div class="between"><div><span class="chip o">${I('bell', 's')} ${T('طلب جديد', 'New order')}</span><h3 style="font-size:19px;margin-top:8px">#${nb(job.id)} · ${custName(job.cust)}</h3></div>${ringHTML('kcount', 90)}</div>
+    <div class="route2">${job.items.map(it => `<div class="row"><img src="${P(dish(it[0]).ph)}" style="width:40px;height:40px;border-radius:12px;object-fit:cover" alt=""><span style="flex:1">${nb(it[2])} × ${N(dish(it[0]))} <span style="color:#e9c4a8">(${T(SIZES[it[1]][0], SIZES[it[1]][1])})</span></span></div>`).join('')}</div>
+    <div class="between"><span style="color:#e9c4a8">${T('ربحك من الطلب', 'Your earning')}</span><b style="color:var(--lime);font-size:20px">${M(Math.round(job.sub * (100 - D.commission) / 100))}</b></div>
+    <div class="row" style="margin-top:14px"><button class="btn red" style="width:auto;padding:0 20px" data-a="kreject">${T('اعتذار', 'Decline')}</button><button class="btn" data-a="kaccept">${T('قبول وابدأ الطبخ', 'Accept and start cooking')}</button></div></div>` : ''}
+  <div class="kpis" style="margin-top:14px">
+    <div class="kpi dk">${I('money')}<div class="l">${T('مبيعات النهارده', 'Sales today')}</div><div class="v">${M(2840)}</div><div class="t" style="color:var(--lime)">+18% ${T('عن امبارح', 'vs yesterday')}</div></div>
+    <div class="kpi">${I('receipt')}<div class="l">${T('طلبات النهارده', 'Orders today')}</div><div class="v">${nb(16)}</div><div class="t">${nb(act.length)} ${T('في المطبخ دلوقتي', 'in the kitchen now')}</div></div>
+    <div class="kpi">${I('star')}<div class="l">${T('تقييمك', 'Your rating')}</div><div class="v">${nb(c.rate)}</div><div class="t">${nb(312)} ${T('تقييم', 'reviews')}</div></div>
+    <div class="kpi or">${I('plate')}<div class="l">${T('أطباق متاحة', 'Portions left')}</div><div class="v">${nb(mine.reduce((a, d) => a + d.left, 0))}</div><div class="t">${T('من 70 النهارده', 'of 70 today')}</div></div></div>
+  <div class="sec"><h3>${T('بيتطبخ دلوقتي', 'Cooking now')}</h3><button data-a="go" data-v="korders">${T('كل الطلبات', 'All orders')}</button></div>
+  ${act.map(kOrderCard).join('') || `<div class="card mut" style="text-align:center">${T('مفيش طلبات في المطبخ دلوقتي', 'No orders in the kitchen now')}</div>`}
+  <div class="sec"><h3>${T('الكميات المتاحة النهارده', 'Portions available today')}</h3></div>
+  <div class="card list">${mine.map(d => `<div class="li"><img class="av" src="${P(d.ph)}" alt=""><div style="flex:1"><b style="font-size:13.5px">${N(d)}</b><div class="cap"><div class="prog"><i style="width:${Math.min(100, d.left / 30 * 100)}%"></i></div><span class="mut">${nb(d.left)}</span></div></div></div>`).join('')}</div>
+  </main>`);
+};
+const kOrderCard = o => `<div class="order"><div class="between"><b>#${nb(o.id)} · ${custName(o.cust)}</b>${stBadge(o.st)}</div>
+  <div class="mut" style="margin-top:4px">${o.items.map(it => `${nb(it[2])} × ${N(dish(it[0]))}`).join('، ')}</div>
+  <div class="between" style="margin-top:8px"><span class="mut">${tLabel(o.t)} · ${M(o.sub)}</span>${o.st === 1 ? `<span class="btn sm" data-a="kready" data-id="${o.id}">${I('bags', 's')} ${T('جاهز للاستلام', 'Ready for pickup')}</span>` : o.st === 0 ? `<span class="badge o">${T('مستني قبولك', 'Awaiting you')}</span>` : `<span class="badge">${o.st >= 4 ? T('اتسلم', 'Delivered') : T('مع المندوب', 'With driver')}</span>`}</div></div>`;
+VIEWS.korders = () => {
+  const list = D.orders.filter(o => o.cook === ME_COOK);
+  return shell(`${topbar(T('طلبات المطبخ', 'Kitchen orders'))}<main class="scr fadein">
+  <div class="seg">${[['all', 'الكل', 'All'], ['act', 'الحالية', 'Active'], ['done', 'المكتملة', 'Completed']].map(x => `<button class="${V.ostat === x[0] ? 'on' : ''}" data-a="ostat" data-s="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  <div style="margin-top:14px">${list.filter(o => V.ostat === 'all' || (V.ostat === 'act' ? o.st < 4 : o.st === 4)).map(kOrderCard).join('') || `<div class="empty">${I('receipt', 'xl')}${T('مفيش طلبات', 'No orders')}</div>`}</div>
+  <div class="card" style="margin-top:6px"><b>${T('الطلبات المسبقة لبكرة', 'Pre-orders for tomorrow')}</b><div class="list" style="margin-top:6px">${[['d2', 3, '13:00'], ['d1', 5, '14:00'], ['d12', 12, '15:00']].map(x => `<div class="li"><img class="av" src="${P(dish(x[0]).ph)}" alt=""><div style="flex:1"><b style="font-size:13.5px">${nb(x[1])} × ${N(dish(x[0]))}</b><div class="mut">${T('بكرة', 'Tomorrow')} ${nb(x[2])}</div></div></div>`).join('')}</div></div>
+  </main>`);
+};
+VIEWS.kmenu = () => {
+  const mine = D.dishes.filter(d => d.cook === ME_COOK), rs = D.recipes.filter(r => r.by === ME_COOK);
+  return shell(`${topbar(T('المنيو والوصفات', 'Menu and recipes'))}<main class="scr fadein">
+  <div class="seg">${[['menu', 'أكلاتي', 'My dishes'], ['rec', 'وصفاتي', 'My recipes']].map(x => `<button class="${V.kseg === x[0] ? 'on' : ''}" data-a="kseg" data-s="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  ${V.kseg === 'menu' ? `<button class="btn" style="margin-top:14px" data-a="newdish">${svg.plus} ${T('ضيف أكلة جديدة', 'Add a new dish')}</button>
+  <div style="margin-top:12px">${mine.map(d => `<div class="order"><div class="row"><img src="${P(d.ph)}" style="width:66px;height:66px;border-radius:18px;object-fit:cover" alt=""><div style="flex:1;min-width:0"><b>${N(d)}</b><div class="mut">${T('فرد', '1 person')} ${M(d.price)} · ${T('عيلة', 'family')} ${M(price(d, 2))}</div><div class="mut">${T('متاح النهارده', 'Today')}: ${nb(d.left)} ${T('طبق', 'portions')}</div></div><button class="toggle ${d.on ? 'on' : ''}" data-a="dtoggle" data-id="${d.id}"></button></div>
+    <div class="row" style="margin-top:10px"><span class="btn sm line" style="flex:1" data-a="editdish" data-id="${d.id}">${T('تعديل السعر والكمية', 'Edit price and portions')}</span></div></div>`).join('')}</div>`
+    : `<button class="btn" style="margin-top:14px" data-a="newrecipe">${I('video', 's')} ${T('انشري وصفة جديدة', 'Publish a new recipe')}</button>
+  <div class="note">${I('bulb')}${T('الوصفات بتجيبلك متابعين جداد وبتزود طلبات أكلك', 'Recipes bring you new followers and more orders')}</div>
+  <div style="margin-top:12px">${rs.map(r => `<div class="order"><div class="row"><img src="${P(r.ph)}" style="width:66px;height:66px;border-radius:18px;object-fit:cover" alt=""><div style="flex:1"><b>${N(r)}</b><div class="mut">${I('heart', 's').replace('ic s', 'ic s" style="width:14px;height:14px;display:inline;vertical-align:-2px')} ${nb(r.likes)} · ${nb(r.time)} ${T('دقيقة', 'min')}</div>${r.ok ? `<span class="badge">${T('منشورة', 'Published')}</span>` : `<span class="badge o">${T('في المراجعة', 'In review')}</span>`}</div></div></div>`).join('')}</div>`}
+  </main>`);
+};
+VIEWS.kearn = () => shell(`${topbar(T('الأرباح', 'Earnings'))}<main class="scr fadein">
+  <div class="wallet"><div style="font-size:13px;opacity:.9">${T('رصيدك المتاح للسحب', 'Available balance')}</div><div class="v">${M(D.kBalance)}</div><div style="font-size:12px;opacity:.9">${T('عمولة التطبيق', 'App commission')} ${nb(D.commission + '%')} · ${T('التحويل كل خميس', 'Payout every Thursday')}</div>
+  <button class="btn ghost sm" style="margin-top:12px;position:relative;z-index:2" data-a="withdraw">${I('money', 's')} ${T('اسحب أرباحك', 'Withdraw')}</button></div>
+  <div class="card" style="margin-top:14px"><div class="between"><b>${T('مبيعات الأسبوع', 'This week')}</b><b style="color:var(--o)">${M(14650)}</b></div>
+  <div class="bars">${[[1850, 'س', 'Sa'], [2300, 'ح', 'Su'], [1600, 'ن', 'Mo'], [2050, 'ث', 'Tu'], [2400, 'ر', 'We'], [3200, 'خ', 'Th'], [1250, 'ج', 'Fr']].map(b => `<div><i style="height:${b[0] / 3200 * 100}%"></i><small>${T(b[1], b[2])}</small></div>`).join('')}</div></div>
+  <div class="sec"><h3>${T('آخر التحويلات', 'Recent payouts')}</h3></div>
+  <div class="card list">${[['phone', 'فودافون كاش', 'Vodafone Cash', 4200, '5 ديسمبر', 'Dec 5'], ['money', 'إنستاباي', 'InstaPay', 3850, '28 نوفمبر', 'Nov 28'], ['phone', 'فودافون كاش', 'Vodafone Cash', 4610, '21 نوفمبر', 'Nov 21']].map(x => `<div class="li">${I(x[0])}<div style="flex:1"><b>${T(x[1], x[2])}</b><div class="mut">${T(x[4], x[5])}</div></div><b>${M(x[3])}</b></div>`).join('')}</div>
+  </main>`);
+
+/* ---- driver ---- */
+VIEWS.ddash = () => {
+  const j = D.dJob, o = j && D.orders.find(x => x.id === j.id), c = o && cook(o.cook);
+  const st = [['اتجه لمطبخ', 'Head to kitchen'], ['استلمت الأكل', 'Picked up'], ['في الطريق للعميل', 'On the way'], ['سلّمت الطلب', 'Delivered']];
+  return shell(`${topbar(T('أهلاً، كريم', 'Hi, Karim'), T('مندوب أكل بيتي', 'Akl Beity driver'))}<main class="scr fadein">
+  <button class="online ${D.online ? 'on' : ''}" data-a="donline" style="width:100%;text-align:start">${I('scooter', 'l')}<div style="flex:1"><b>${D.online ? T('متاح لاستقبال رحلات', 'Online for trips') : T('غير متاح', 'Offline')}</b><div class="mut">${T('اقفل لما تخلص شغلك', 'Turn off when you finish')}</div></div><span class="toggle ${D.online ? 'on' : ''}"></span></button>
+  <div class="kpis" style="margin-top:14px"><div class="kpi dk">${I('money')}<div class="l">${T('أرباح النهارده', 'Today')}</div><div class="v">${M(D.earnToday)}</div></div><div class="kpi">${I('scooter')}<div class="l">${T('رحلات', 'Trips')}</div><div class="v">${nb(D.trips)}</div></div></div>
+  ${o ? `<div class="offer" style="margin-top:14px"><div class="between"><div><span class="chip o">${j.stage === 0 ? T('رحلة جديدة', 'New trip') : T('رحلة شغالة', 'Active trip')}</span><h3 style="font-size:19px;margin-top:8px">#${nb(o.id)} · ${M(35)}</h3><div style="color:#e9c4a8;font-size:12.5px">${nb('3.8')} ${T('كم', 'km')} · ${T('علبة حرارية', 'Thermal box')}</div></div>${j.stage === 0 ? ringHTML('dcount', 30) : I('bags', 'xl')}</div>
+    <div class="route2"><div class="row"><i class="pt"></i><span>${T('استلام من', 'Pick up from')} <b>${N(c)}</b> · ${N(c.area)}</span></div><div class="row"><i class="pt h"></i><span>${T('تسليم لـ', 'Deliver to')} <b>${custName(o.cust)}</b> · ${T('مدينة نصر، شارع الطيران', 'Nasr City, El Tayaran St')}</span></div></div>
+    ${o.pay === 'cash' ? `<div class="between"><span style="color:#e9c4a8">${T('حصّل كاش من العميل', 'Collect cash')}</span><b style="color:var(--lime)">${M(o.total)}</b></div>` : `<div class="between"><span style="color:#e9c4a8">${T('مدفوع أونلاين', 'Paid online')}</span><b style="color:var(--lime)">✓</b></div>`}
+    ${j.stage === 0 ? `<div class="row" style="margin-top:14px"><button class="btn red" style="width:auto;padding:0 20px" data-a="dreject">${T('رفض', 'Decline')}</button><button class="btn" data-a="daccept">${T('قبول الرحلة', 'Accept trip')}</button></div>`
+      : `<div class="steps" style="margin-top:12px">${st.map((s, i) => `<div class="step ${i < j.stage - 1 ? 'done' : i === j.stage - 1 ? 'cur' : ''}"><span class="bul">${i < j.stage - 1 ? '✓' : nb(i + 1)}</span><div><b style="color:#fff">${T(s[0], s[1])}</b></div></div>`).join('')}</div>
+      <button class="btn" style="margin-top:12px" data-a="dnext">${[T('وصلت المطبخ، استلمت الأكل', 'At kitchen, picked up'), T('ابدأ التوصيل', 'Start delivery'), T('سلّمت الطلب', 'Mark delivered'), ''][j.stage - 1]}</button>`}</div>`
+    : `<div class="empty">${I('map', 'xl')}${D.online ? T('مستني رحلة جديدة قريبة منك...', 'Waiting for a nearby trip...') : T('افتح الاستقبال عشان توصلك رحلات', 'Go online to get trips')}<button class="btn line" style="margin-top:14px" data-a="dnew">${T('(تجربة) جيب رحلة', '(Demo) Get a trip')}</button></div>`}
+  </main>`);
+};
+VIEWS.dearn = () => shell(`${topbar(T('الأرباح', 'Earnings'))}<main class="scr fadein">
+  <div class="wallet"><div style="font-size:13px;opacity:.9">${T('أرباح الأسبوع', 'This week')}</div><div class="v">${M(2460)}</div><div style="font-size:12px;opacity:.9">${nb(48)} ${T('رحلة', 'trips')} · ${T('كاش متحصل', 'Cash collected')} ${M(3120)}</div></div>
+  <div class="card" style="margin-top:14px"><b>${T('رحلات الأسبوع', 'Trips this week')}</b><div class="bars">${[[6, 'س', 'Sa'], [8, 'ح', 'Su'], [5, 'ن', 'Mo'], [7, 'ث', 'Tu'], [9, 'ر', 'We'], [10, 'خ', 'Th'], [3, 'ج', 'Fr']].map(b => `<div><i class="g" style="height:${b[0] * 10}%"></i><small>${T(b[1], b[2])}</small></div>`).join('')}</div></div>
+  <div class="card list" style="margin-top:12px">${[['trophy', 'مكافأة 10 رحلات', '10 trip bonus', 100], ['scooter', 'رسوم التوصيل', 'Delivery fees', 1960], ['like', 'إكراميات', 'Tips', 400]].map(x => `<div class="li">${I(x[0])}<b style="flex:1">${T(x[1], x[2])}</b><b>${M(x[3])}</b></div>`).join('')}</div></main>`);
+VIEWS.dhist = () => shell(`${topbar(T('سجل الرحلات', 'Trip history'))}<main class="scr fadein">${D.orders.filter(o => o.st === 4).concat(D.orders.slice(0, 2)).map(o => `<div class="order"><div class="between"><b>#${nb(o.id)} · ${N(cook(o.cook))}</b><b style="color:var(--g2)">+${M(35)}</b></div><div class="mut">${custName(o.cust)} · ${tLabel(o.t)} · ${nb('3.8')} ${T('كم', 'km')}</div></div>`).join('')}</main>`);
+
+/* ---- admin ---- */
+VIEWS.adash = () => shell(`${topbar(T('لوحة التحكم', 'Dashboard'), T('أكل بيتي · النهارده', 'Akl Beity · Today'))}<main class="scr fadein">
+  <div class="kpis">
+    <div class="kpi dk">${I('money')}<div class="l">${T('مبيعات النهارده', 'Sales today')}</div><div class="v">${M(48650)}</div><div class="t" style="color:var(--lime)">+22%</div></div>
+    <div class="kpi or">${I('receipt')}<div class="l">${T('طلبات', 'Orders')}</div><div class="v">${nb(286)}</div><div class="t">${nb(D.orders.filter(o => o.st < 4).length)} ${T('شغالة دلوقتي', 'active now')}</div></div>
+    <div class="kpi">${I('chef')}<div class="l">${T('مطابخ شغالة', 'Active kitchens')}</div><div class="v">${nb(D.cooks.filter(c => c.ok && c.open).length * 31)}</div><div class="t">${nb(D.cooks.filter(c => !c.ok).length)} ${T('طلب انضمام', 'pending')}</div></div>
+    <div class="kpi">${I('users')}<div class="l">${T('عملاء جداد', 'New customers')}</div><div class="v">${nb(74)}</div><div class="t">+12%</div></div>
+    <div class="kpi">${I('up')}<div class="l">${T('عمولة التطبيق', 'App commission')}</div><div class="v">${M(Math.round(48650 * D.commission / 100))}</div><div class="t">${nb(D.commission + '%')}</div></div>
+    <div class="kpi">${I('star')}<div class="l">${T('متوسط التقييم', 'Avg rating')}</div><div class="v">${nb(4.8)}</div><div class="t">${nb(1240)} ${T('تقييم', 'reviews')}</div></div></div>
+  <div class="card" style="margin-top:14px"><div class="between"><b>${T('المبيعات آخر 7 أيام', 'Sales, last 7 days')}</b><span class="mut">${T('ألف ج.م', 'K EGP')}</span></div>
+  <div class="bars">${[[31, 'س', 'Sa'], [36, 'ح', 'Su'], [28, 'ن', 'Mo'], [39, 'ث', 'Tu'], [42, 'ر', 'We'], [51, 'خ', 'Th'], [48, 'ج', 'Fr']].map(b => `<div><small class="num">${b[0]}</small><i style="height:${b[0] / 51 * 80}%"></i><small>${T(b[1], b[2])}</small></div>`).join('')}</div></div>
+  <div class="sec"><h3>${T('الأكثر مبيعاً', 'Best sellers')}</h3></div>
+  <div class="card list">${['d1', 'd3', 'd12', 'd4', 'd13'].map((id, i) => { const d = dish(id); return `<div class="li"><b style="width:18px">${nb(i + 1)}</b><img class="av" src="${P(d.ph)}" alt=""><div style="flex:1;min-width:0"><b style="font-size:13.5px">${N(d)}</b><div class="mut">${N(cook(d.cook))}</div></div><span class="badge">${nb(d.n)}</span></div>`; }).join('')}</div>
+  <div class="sec"><h3>${T('طريقة الدفع', 'Payment mix')}</h3></div>
+  <div class="card">${[['cash', 38], ['vf', 21], ['card', 19], ['insta', 14], ['valu', 8]].map(x => { const p = PAYS.find(y => y[0] === x[0]); return `<div style="margin-top:8px"><div class="between"><span class="row" style="gap:6px">${I(p[1], 's')}${T(p[2], p[3])}</span><b>${nb(x[1] + '%')}</b></div><div class="prog" style="margin-top:4px"><i style="width:${x[1] * 2.4}%"></i></div></div>`; }).join('')}</div>
+  </main>`);
+VIEWS.aorders = () => {
+  const list = D.orders.filter(o => V.aost === 'all' || (V.aost === 'act' ? o.st < 4 : o.st === 4));
+  return shell(`${topbar(T('كل الطلبات', 'All orders'))}<main class="scr fadein">
+  <div class="seg">${[['all', 'الكل', 'All'], ['act', 'الشغالة', 'Active'], ['done', 'المكتملة', 'Completed']].map(x => `<button class="${V.aost === x[0] ? 'on' : ''}" data-a="aost" data-s="${x[0]}">${T(x[1], x[2])}</button>`).join('')}</div>
+  <div style="margin-top:14px">${list.map(o => `<div class="order"><div class="between"><b>#${nb(o.id)} · ${custName(o.cust)}</b>${stBadge(o.st)}</div>
+    <div class="row" style="margin-top:8px"><img class="av" src="${P(cook(o.cook).ph)}" alt=""><div style="flex:1;min-width:0"><div style="font-size:13px;font-weight:700">${N(cook(o.cook))}</div><div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${o.items.map(it => N(dish(it[0]))).join('، ')}</div></div><b>${M(o.total)}</b></div>
+    <div class="between" style="margin-top:8px"><span class="mut">${I(PAYS.find(p => p[0] === o.pay)[1], 's').replace('ic s', 'ic s" style="width:16px;height:16px;display:inline;vertical-align:-3px')} ${T(PAYS.find(p => p[0] === o.pay)[2], PAYS.find(p => p[0] === o.pay)[3])} · ${o.drv ? N(drv(o.drv)) : T('من غير مندوب', 'No driver')}</span>${o.st < 4 ? `<span class="btn sm line" data-a="assign" data-id="${o.id}">${o.drv ? T('غيّر', 'Change') : T('عيّن مندوب', 'Assign')}</span>` : ''}</div></div>`).join('')}</div></main>`);
+};
+VIEWS.acooks = () => shell(`${topbar(T('المطابخ والطباخين', 'Kitchens and cooks'))}<main class="scr fadein">
+  ${D.cooks.filter(c => !c.ok).map(c => `<div class="order" style="border:1.5px solid #ffd9bb"><div class="row"><img class="avatar" src="${P(c.ph)}" alt=""><div style="flex:1"><b>${N(c)}</b> <span class="badge o">${T('طلب انضمام', 'New request')}</span><div class="mut">${N(c.area)} · ${N(c.bio)}</div></div></div>
+    <div class="card list" style="margin-top:10px;padding:6px 12px;box-shadow:none;background:#fbf4ec">${[['doc', 'صورة البطاقة', 'ID copy', 1], ['shield', 'الشهادة الصحية', 'Health certificate', 1], ['home', 'صور المطبخ', 'Kitchen photos', 1]].map(x => `<div class="li">${I(x[0], 's')}<span style="flex:1">${T(x[1], x[2])}</span><span class="badge">${T('اترفعت', 'Uploaded')}</span></div>`).join('')}</div>
+    <div class="row" style="margin-top:10px"><button class="btn sm red" style="flex:1" data-a="crej" data-id="${c.id}">${T('رفض', 'Reject')}</button><button class="btn sm g" style="flex:1" data-a="cok" data-id="${c.id}">${T('قبول وتفعيل', 'Approve')}</button></div></div>`).join('')}
+  <div class="sec"><h3>${T('المطابخ المفعلة', 'Active kitchens')}</h3><span class="mut">${nb(D.cooks.filter(c => c.ok).length)}</span></div>
+  ${D.cooks.filter(c => c.ok).map(c => `<div class="order"><div class="row"><img class="avatar" src="${P(c.ph)}" alt=""><div style="flex:1"><b>${N(c)}</b> ${c.cert ? `<span class="verified">${I('shield')} ${T('شهادة صحية', 'Certified')}</span>` : ''}<div class="mut">${N(c.area)} · ★ ${nb(c.rate)} · ${nb(c.orders)} ${T('طلب', 'orders')}</div></div><button class="toggle ${c.open ? 'on' : ''}" data-a="copen" data-id="${c.id}"></button></div></div>`).join('')}
+  <div class="sec"><h3>${T('المناديب', 'Drivers')}</h3></div>
+  <div class="card list">${D.drivers.map(v => `<div class="li"><img class="av" src="${P('driver')}" alt=""><div style="flex:1"><b>${N(v)}</b><div class="mut">${nb(v.trips)} ${T('رحلة', 'trips')} · ★ ${nb(v.rate)}</div></div><span class="badge ${v.on ? '' : 'gr'}">${v.on ? T('متاح', 'Online') : T('أوفلاين', 'Offline')}</span></div>`).join('')}</div></main>`);
+VIEWS.arecipes = () => shell(`${topbar(T('مراجعة الوصفات', 'Recipe review'))}<main class="scr fadein">
+  <div class="sec" style="margin-top:6px"><h3>${T('مستنية مراجعة', 'Waiting for review')}</h3><span class="cnt">${nb(D.recipes.filter(r => !r.ok).length)}</span></div>
+  ${D.recipes.filter(r => !r.ok).map(r => `<div class="order"><div class="row"><img src="${P(r.ph)}" style="width:66px;height:66px;border-radius:18px;object-fit:cover" alt=""><div style="flex:1"><b>${N(r)}</b><div class="mut">${r.by === 'user' ? T(r.uar, r.uen) : N(cook(r.by))} · ${nb(r.ing.length)} ${T('مكونات', 'ingredients')} · ${nb(r.steps.length)} ${T('خطوات', 'steps')}</div></div></div>
+    <div class="row" style="margin-top:10px"><button class="btn sm red" style="flex:1" data-a="rrej" data-id="${r.id}">${T('إخفاء', 'Hide')}</button><button class="btn sm g" style="flex:1" data-a="rok" data-id="${r.id}">${T('نشر', 'Publish')}</button></div></div>`).join('') || `<div class="card mut" style="text-align:center">${T('كل الوصفات اتراجعت', 'All recipes reviewed')}</div>`}
+  <div class="sec"><h3>${T('الوصفات المنشورة', 'Published recipes')}</h3><span class="mut">${nb(D.recipes.filter(r => r.ok).length)}</span></div>
+  <div class="card list">${D.recipes.filter(r => r.ok).map(r => `<div class="li"><img class="av" src="${P(r.ph)}" alt=""><div style="flex:1;min-width:0"><b style="font-size:13.5px">${N(r)}</b><div class="mut">${I('heart', 's').replace('ic s', 'ic s" style="width:13px;height:13px;display:inline;vertical-align:-2px')} ${nb(r.likes)}</div></div><button class="btn sm line" data-a="recipe" data-id="${r.id}">${T('عرض', 'View')}</button></div>`).join('')}</div></main>`);
+VIEWS.aset = () => shell(`${topbar(T('الإعدادات', 'Settings'))}<main class="scr fadein">
+  <div class="card"><b>${T('الرسوم والعمولة', 'Fees and commission')}</b>
+    <div class="between" style="margin-top:12px"><span>${T('عمولة التطبيق من المطبخ', 'Commission from kitchens')}</span><div class="serv"><button data-a="comm" data-d="-1">−</button><b class="num">${D.commission}%</b><button data-a="comm" data-d="1">+</button></div></div>
+    <div class="between" style="margin-top:10px"><span>${T('رسوم التوصيل', 'Delivery fee')}</span><div class="serv"><button data-a="fee" data-d="-5">−</button><b class="num">${D.baseFee}</b><button data-a="fee" data-d="5">+</button></div></div></div>
+  <div class="sec"><h3>${T('طرق الدفع', 'Payment methods')}</h3></div>
+  <div class="card list">${PAYS.map(p => `<div class="li">${I(p[1])}<b style="flex:1">${T(p[2], p[3])}</b><button class="toggle ${D.payOn[p[0]] ? 'on' : ''}" data-a="paytog" data-p="${p[0]}"></button></div>`).join('')}</div>
+  <div class="sec"><h3>${T('الكوبونات والعروض', 'Coupons and offers')}</h3><button data-a="newcoupon">+ ${T('كوبون', 'Coupon')}</button></div>
+  <div class="card list">${D.coupons.map((c, i) => `<div class="li">${I('gift')}<div style="flex:1"><b dir="ltr">${c.code}</b><div class="mut">${T(c.ar, c.en)} · ${nb(c.used)} ${T('استخدام', 'uses')}</div></div><button class="toggle ${c.on ? 'on' : ''}" data-a="ctog" data-i="${i}"></button></div>`).join('')}</div>
+  <div class="mini" style="margin-top:14px"><button data-a="push">${I('mega')}${T('إشعار للكل', 'Notify all')}</button><button data-a="custs">${I('users')}${T('العملاء', 'Customers')}</button><button data-a="cats">${I('plate')}${T('الأقسام', 'Categories')}</button></div>
+  </main>`);
+
+/* ---------- sheets ---------- */
+function menuSheet() {
+  const R = { customer: ['عميل', 'Customer'], cook: ['طباخ', 'Home cook'], driver: ['مندوب', 'Driver'], admin: ['أدمن', 'Admin'] }[D.role];
+  sheet(`<div class="row" style="margin-bottom:12px"><img src="img/emblem.png" style="width:58px;border-radius:16px" alt=""><div><h3>${T('أكل بيتي', 'Akl Beity')}</h3><span class="badge">${T(R[0], R[1])}</span></div></div>
+  <div class="card list menu">
+    <button class="li" data-a="lang">${I('globe')}${T('اللغة: عربي', 'Language: English')}<span class="mut" style="margin-inline-start:auto">${T('English', 'عربي')}</span></button>
+    <button class="li" data-a="account">${I('user')}${T('بيانات الحساب', 'Account info')}</button>
+    ${D.role === 'customer' ? `<button class="li" data-a="go" data-v="favs">${I('heart')}${T('المفضلة', 'Favorites')}</button><button class="li" data-a="shoplist">${I('note')}${T('قائمة المشتريات', 'Shopping list')}</button><button class="li" data-a="addr">${I('pin')}${T('عناويني', 'My addresses')}</button><button class="li" data-a="plan">${I('crown')}${T('باقة الغدا الأسبوعية', 'Weekly lunch plan')}</button>` : ''}
+    <button class="li" data-a="support">${I('tel')}${T('الدعم الفني', 'Support')}</button>
+    <button class="li" data-a="about">${I('bulb')}${T('عن أكل بيتي', 'About Akl Beity')}</button>
+    <button class="li" data-a="logout" style="color:#c0392b">${I('door')}${T('تسجيل الخروج', 'Log out')}</button>
+  </div>`);
+}
+function cartSheet() {
+  if (!D.cart.length) { close(); return; }
+  sheet(`<h3>${T('سلة الطلب', 'Your cart')}</h3>
+  <div class="card list" style="margin-top:10px">${D.cart.map((c, i) => { const d = dish(c.d); return `<div class="li"><img class="av" src="${P(d.ph)}" alt=""><div style="flex:1;min-width:0"><b style="font-size:13.5px">${N(d)}</b><div class="mut">${T(SIZES[c.s][0], SIZES[c.s][1])} · ${M(price(d, c.s))}</div></div><div class="qty"><button data-a="cq" data-i="${i}" data-d="-1">−</button><b class="num">${c.q}</b><button data-a="cq" data-i="${i}" data-d="1">+</button></div></div>`; }).join('')}</div>
+  <div class="card between" style="margin-top:12px"><b>${T('الإجمالي قبل التوصيل', 'Subtotal')}</b><b>${M(cartSum())}</b></div>
+  <button class="btn" style="margin-top:14px" data-a="tocheckout">${T('كمّل الطلب', 'Continue to checkout')}</button>`);
+}
+function rateSheet() { sheet(`<div style="text-align:center"><img class="avatar" src="${P(cook(D.orders.find(o => o.id === V.rateId).cook).ph)}" style="width:76px;height:76px;margin:0 auto;border-radius:24px" alt=""><h3 style="margin-top:10px">${T('إيه رأيك في الأكل؟', 'How was the food?')}</h3><div class="stars">${[1, 2, 3, 4, 5].map(n => `<button class="${n <= V.stars ? 'on' : ''}" data-a="star" data-n="${n}">⭐</button>`).join('')}</div></div><textarea class="inp" placeholder="${T('اكتب رأيك للطباخ (اختياري)', 'A note for the cook (optional)')}"></textarea><button class="btn" style="margin-top:12px" data-a="ratego">${T('إرسال التقييم', 'Submit')}</button>`); }
+function shopSheet() {
+  sheet(`<div class="row">${I('note', 'l')}<div><h3>${T('قائمة المشتريات', 'Shopping list')}</h3><p class="mut">${T('من الوصفات اللي اخترتها', 'From the recipes you picked')}</p></div></div>
+  ${D.shop.length ? `<div class="card list ings" style="margin-top:10px">${D.shop.map((g, i) => `<button class="li ${g.d ? 'got' : ''}" data-a="shopt" data-i="${i}" style="width:100%;text-align:start">${I(g.ic)}<div><b>${T(g.ar, g.en)}</b><div class="mut">${g.q}</div></div><span class="ck">✓</span></button>`).join('')}</div>
+  <button class="btn" style="margin-top:12px" data-a="shopgo">${I('basket', 's')} ${T('اطلبها من أقرب سوبر ماركت', 'Order from the nearest market')}</button><button class="btn line" style="margin-top:8px" data-a="shopclr">${T('امسح القائمة', 'Clear list')}</button>` : `<div class="empty">${I('basket', 'xl')}${T('القائمة فاضية. افتح أي وصفة واضغط "ضيف الناقص"', 'Empty. Open a recipe and tap "Add missing"')}</div>`}`);
+}
+function planSheet() {
+  V.planN = V.planN || 5;
+  sheet(`<div class="row">${I('crown', 'l')}<div><h3>${T('باقة الغدا الأسبوعية', 'Weekly lunch plan')}</h3><p class="mut">${T('أكلة بيتي مختلفة كل يوم توصلك وقت الغدا', 'A different home meal every day at lunch time')}</p></div></div>
+  ${[[3, 450, 399], [5, 750, 640], [7, 1050, 860]].map(p => `<button class="opt ${V.planN === p[0] ? 'on' : ''}" data-a="planpick" data-n="${p[0]}">${I('cal')}<div><b>${nb(p[0])} ${T('وجبات في الأسبوع', 'meals a week')}</b><small><s>${M(p[1])}</s> · ${T('وفر', 'save')} ${M(p[1] - p[2])}</small></div><b style="margin-inline-start:auto;color:var(--o)">${M(p[2])}</b><i class="rd" style="margin-inline-start:8px"></i></button>`).join('')}
+  <div class="card list" style="margin-top:12px">${[['d1', 'السبت', 'Sat'], ['d4', 'الأحد', 'Sun'], ['d6', 'الإثنين', 'Mon'], ['d13', 'التلات', 'Tue'], ['d2', 'الأربع', 'Wed']].map(x => `<div class="li"><img class="av" src="${P(dish(x[0]).ph)}" alt=""><b style="width:60px">${T(x[1], x[2])}</b><span class="mut" style="flex:1">${N(dish(x[0]))}</span></div>`).join('')}</div>
+  <button class="btn" style="margin-top:14px" data-a="plango">${T('اشترك في الباقة', 'Subscribe to the plan')}</button>`);
+}
+
+/* ---------- actions ---------- */
+const go = v => { close(); V.view = v; render(); };
+const A = {
+  close, lang() { D.lang = D.lang === 'ar' ? 'en' : 'ar'; D.msgs = []; save(); close(); render(1); },
+  role(e) { D.role = e.dataset.r; V.otp = 0; V.otpFill = 0; save(); render(); },
+  unrole() { D.role = null; save(); render(); },
+  sendotp() { const p = $('#phone'); D.phone = p ? p.value.replace(/\D/g, '') : ''; V.otp = 1; save(); render(); toast(T('الكود اتبعت: 1234', 'Code sent: 1234'), 'phone'); },
+  otpfill() { V.otpFill = 1; render(); },
+  verify() { D.logged = true; V.view = null; save(); render(); toast(T('أهلاً بيك!', 'Welcome!'), 'spark'); },
+  onbnext() { if (V.onb < 2) { V.onb++; render(); } else { D.onb = true; save(); render(); } },
+  onbskip() { D.onb = true; save(); render(); },
+  go(e) { const v = e.dataset.v; if (v === 'search') V.q = V.q || ''; go(v); },
+  menu: menuSheet,
+  notif() { sheet(`<h3>${T('الإشعارات', 'Notifications')}</h3><div class="card list" style="margin-top:10px">${D.notif.map(n => `<div class="li">${I(n[0])}<span>${T(n[1], n[2])}</span></div>`).join('')}</div>`); },
+  account() { sheet(`<h3>${T('بيانات الحساب', 'Account')}</h3><label class="field"><span>${T('الاسم', 'Name')}</span><input class="inp" value="${D.role === 'cook' ? T('سعاد محمد', 'Soad Mohamed') : D.role === 'driver' ? T('كريم سعيد', 'Karim Saeed') : D.role === 'admin' ? T('مدير التطبيق', 'App admin') : T('سارة محمود', 'Sara Mahmoud')}"></label><label class="field"><span>${T('الموبايل', 'Mobile')}</span><input class="inp" dir="ltr" value="+20 ${D.phone || '1012345678'}"></label><button class="btn" style="margin-top:14px" data-a="saveacc">${T('حفظ', 'Save')}</button>`); },
+  saveacc() { close(); toast(T('اتحفظت البيانات', 'Saved')); },
+  support() { sheet(`<h3>${T('الدعم الفني', 'Support')}</h3><p class="mut">${T('فريقنا متاح كل يوم من 9 الصبح لـ 12 بالليل', 'We are here every day, 9 AM to midnight')}</p><div class="card list" style="margin-top:10px"><div class="li">${I('chat')}<b>${T('شات مع الدعم', 'Chat with support')}</b></div><div class="li">${I('tel')}<b dir="ltr">19XXX</b></div><div class="li">${I('doc')}<b>${T('الأسئلة الشائعة', 'FAQ')}</b></div></div>`); },
+  about() { sheet(`<div style="text-align:center"><img src="img/emblem.png" style="width:90px;margin:0 auto;border-radius:24px" alt=""><h3 style="margin-top:10px">${T('أكل بيتي', 'Akl Beity')}</h3><p class="mut" style="line-height:1.8">${T('منصة بتجمع الطباخين في البيوت مع الناس اللي نفسها في أكل بيتي، ومعاها مكتبة وصفات مصرية خطوة بخطوة.', 'A platform connecting home cooks with people who miss home food, plus a library of step by step Egyptian recipes.')}</p><p class="mut" style="font-size:12px;margin-top:8px">${T('الإصدار', 'Version')} ${nb('1.0.0')}</p></div>`); },
+  addr() { sheet(`<h3>${T('عناويني', 'My addresses')}</h3>${[['home', 'البيت', 'Home', D.addr.ar, D.addr.en], ['office', 'الشغل', 'Work', 'مصر الجديدة، شارع الثورة، برج 7', 'Heliopolis, El Thawra St, Tower 7']].map((a, i) => `<button class="opt ${i ? '' : 'on'}">${I(a[0])}<div><b>${T(a[1], a[2])}</b><small>${T(a[3], a[4])}</small></div><i class="rd"></i></button>`).join('')}<button class="btn line" style="margin-top:12px" data-a="close">+ ${T('عنوان جديد', 'New address')}</button>`); },
+  logout() { close(); D.logged = false; D.role = null; V.view = null; V.otp = 0; V.otpFill = 0; save(); render(); },
+  cat(e) { V.cat = V.cat === e.dataset.c ? 'all' : e.dataset.c; render(1); if (V.cat !== 'all') setTimeout(() => { const s = document.querySelectorAll('.sec')[1]; s && s.scrollIntoView({ behavior: 'smooth' }); }, 50); },
+  dish(e) { close(); V.dish = e.dataset.id; V.from = V.view === 'dish' ? V.from : V.view; V.size = 1; V.qty = 1; V.view = 'dish'; render(); },
+  cook(e) { close(); V.cook = e.dataset.id; V.view = 'cook'; render(); },
+  fav(e) { const id = e.dataset.id; D.fav = D.fav.includes(id) ? D.fav.filter(x => x !== id) : [...D.fav, id]; save(); if (D.fav.includes(id)) toast(T('اتضافت للمفضلة', 'Added to favorites'), 'heart'); render(1); },
+  favr(e) { const id = e.dataset.id; D.favR = D.favR.includes(id) ? D.favR.filter(x => x !== id) : [...D.favR, id]; save(); if (D.favR.includes(id)) toast(T('الوصفة اتحفظت', 'Recipe saved'), 'heart'); render(1); },
+  fseg(e) { V.fseg = e.dataset.s; render(1); },
+  size(e) { V.size = +e.dataset.i; render(1); },
+  dq(e) { V.qty = Math.max(1, V.qty + +e.dataset.d); render(1); },
+  addcart() { const d = dish(V.dish); const ex = D.cart.find(c => c.d === d.id && c.s === V.size); if (ex) ex.q += V.qty; else D.cart.push({ d: d.id, s: V.size, q: V.qty }); save(); toast(T('اتضاف للسلة', 'Added to cart'), 'cart'); V.view = V.from && V.from !== 'dish' ? V.from : 'home'; render(); },
+  cart: cartSheet,
+  cq(e) { const c = D.cart[+e.dataset.i]; c.q += +e.dataset.d; if (c.q <= 0) D.cart.splice(+e.dataset.i, 1); save(); if (V.view === 'checkout') { if (!D.cart.length) go('home'); else render(1); } else { cartSheet(); render(1); } },
+  tocheckout() { V.pay = V.pay || 'cash'; go('checkout'); },
+  when(e) { V.when = +e.dataset.w; render(1); },
+  slot(e) { V.slot = +e.dataset.i; render(1); },
+  pay(e) { V.pay = e.dataset.p; render(1); },
+  cpn() { if (D.coupon) { D.coupon = null; save(); render(1); return; } const v = ($('#cpn').value || '').trim().toUpperCase(); const c = D.coupons.find(x => x.code === v && x.on); if (c) { D.coupon = c.code; save(); toast(T('الكود اتطبق', 'Code applied'), 'gift'); } else toast(T('الكود ده مش شغال', 'Invalid code'), 'lock'); render(1); },
+  place() {
+    const sub = cartSum(), cooks = [...new Set(D.cart.map(c => dish(c.d).cook))], fee = D.baseFee + (cooks.length - 1) * 10;
+    const disc = D.coupon === 'BEITY20' ? Math.min(60, Math.round(sub * .2)) : D.coupon === 'WELCOME' ? 30 : D.coupon === 'FAMILY50' ? 50 : 0;
+    const id = Math.max(...D.orders.map(o => o.id)) + 1;
+    D.orders.unshift({ id, items: D.cart.map(c => [c.d, c.s, c.q]), sub, fee, disc, total: sub + fee - disc, cook: cooks[0], st: 0, drv: 'v1', cust: 0, t: new Date().toTimeString().slice(0, 5), pay: V.pay, rated: 0, when: V.when });
+    if (cooks.includes(ME_COOK)) D.kJobs.push(id);
+    D.cart = []; D.coupon = null; save(); V.track = id;
+    if (V.pay === 'card' || V.pay === 'valu' || V.pay === 'vf' || V.pay === 'insta') toast(T('تم الدفع بنجاح', 'Payment successful'), 'card'); else toast(T('الطلب اتبعت للطباخ!', 'Order sent to the cook!'), 'chef');
+    go('track');
+  },
+  track(e) { V.track = +e.dataset.id; go('track'); },
+  advance(e) { const o = D.orders.find(x => x.id === +e.dataset.id); o.st = Math.min(4, o.st + 1); save(); render(1); if (o.st === 4) toast(T('الأكل وصل، بالهنا والشفا!', 'Delivered, enjoy!'), 'spark'); },
+  calld() { toast(T('بيتصل بالمندوب...', 'Calling driver...'), 'tel'); },
+  callk() { toast(T('اتفتح شات مع الطباخ', 'Chat with cook opened'), 'chat'); },
+  ostat(e) { V.ostat = e.dataset.s; render(1); },
+  reorder(e) { e.stopPropagation && e.stopPropagation(); const o = D.orders.find(x => x.id === +e.dataset.id); o.items.forEach(it => D.cart.push({ d: it[0], s: it[1], q: it[2] })); save(); toast(T('اتضاف للسلة', 'Added to cart'), 'cart'); cartSheet(); render(1); },
+  rate(e) { V.rateId = +e.dataset.id; V.stars = 5; rateSheet(); },
+  star(e) { V.stars = +e.dataset.n; rateSheet(); },
+  ratego() { const o = D.orders.find(x => x.id === V.rateId); o.rated = V.stars; save(); close(); toast(T('شكراً على تقييمك!', 'Thanks for rating!'), 'star'); render(1); },
+  qset(e) { V.q = e.dataset.t; render(1); },
+  plan: planSheet,
+  planpick(e) { V.planN = +e.dataset.n; planSheet(); },
+  plango() { close(); toast(T('اشتركت في الباقة! أول وجبة بكرة', 'Subscribed! First meal tomorrow'), 'crown'); },
+  /* recipes */
+  rcat(e) { V.rcat = e.dataset.c; render(1); },
+  recipe(e) { close(); V.rcp = e.dataset.id; V.rfrom = ['recipes', 'home', 'search', 'favs', 'assist', 'cook', 'arecipes'].includes(V.view) ? V.view : 'recipes'; V.serv = null; V.got = []; V.view = 'recipe'; render(); },
+  serv(e) { const r = rcp(V.rcp); V.serv = Math.max(1, Math.min(20, (V.serv || r.serv) + +e.dataset.d)); render(1); },
+  got(e) { const i = +e.dataset.i; V.got = V.got.includes(i) ? V.got.filter(x => x !== i) : [...V.got, i]; render(1); },
+  addshop() { const r = rcp(V.rcp), k = (V.serv || r.serv) / r.serv; let n = 0; r.ing.forEach((g, i) => { if (!V.got.includes(i) && !D.shop.find(s => s.ar === g[1])) { D.shop.push({ ic: g[0], ar: g[1], en: g[2], q: `${fmtQ(g[3] * k)} ${T(g[4], g[5])}`, d: 0 }); n++; } }); save(); toast(T(`اتضاف ${n} مكونات للقائمة`, `${n} items added to the list`), 'note'); render(1); },
+  shoplist: shopSheet,
+  shopt(e) { const g = D.shop[+e.dataset.i]; g.d = g.d ? 0 : 1; save(); shopSheet(); },
+  shopclr() { D.shop = []; save(); close(); render(1); },
+  shopgo() { close(); toast(T('اتبعتت القائمة لأقرب سوبر ماركت', 'List sent to the nearest market'), 'basket'); },
+  startcook() { V.step = 0; const s = rcp(V.rcp).steps[0]; V.tLeft = s[2] * 60; V.tRun = 0; go('cookmode'); },
+  cstep(e) { const r = rcp(V.rcp); V.step = Math.max(0, Math.min(r.steps.length - 1, V.step + +e.dataset.d)); V.tLeft = r.steps[V.step][2] * 60; V.tRun = 0; render(); },
+  ttoggle() { V.tRun = V.tRun ? 0 : 1; render(1); },
+  exitcook() { V.tRun = 0; go('recipe'); },
+  donecook() { V.tRun = 0; V.view = 'recipe'; render(); sheet(`<div style="text-align:center">${I('trophy', 'xl').replace('ic xl', 'ic xl" style="margin:0 auto')}<h3 style="margin-top:8px">${T('بالهنا والشفا!', 'Bon appétit!')}</h3><p class="mut">${T('قيّم الوصفة وشارك صورة أكلتك مع الناس', 'Rate the recipe and share a photo of your dish')}</p><div class="stars">${[1, 2, 3, 4, 5].map(n => `<button class="on">⭐</button>`).join('')}</div><button class="btn" data-a="sharepic">${I('spark', 's')} ${T('شارك صورة أكلتك', 'Share your photo')}</button></div>`); },
+  sharepic() { close(); toast(T('اتنشرت صورتك، تسلم إيدك!', 'Photo shared, well done!'), 'like'); },
+  sugg(e) { sendChat(e.dataset.t); },
+  chat() { const i = $('#chatIn'); if (i && i.value.trim()) sendChat(i.value.trim()); },
+  /* cook */
+  kopen() { D.kitchenOpen = !D.kitchenOpen; save(); render(1); toast(D.kitchenOpen ? T('المطبخ اتفتح', 'Kitchen opened') : T('المطبخ اتقفل', 'Kitchen closed'), 'chef'); },
+  kaccept() { const id = D.kJobs.shift(); const o = D.orders.find(x => x.id === id); o.st = 1; save(); toast(T('قبلت الطلب، يلا بينا نطبخ!', 'Accepted, let us cook!'), 'pot'); render(1); },
+  kreject() { const id = D.kJobs.shift(); D.orders = D.orders.filter(x => x.id !== id); save(); toast(T('اتبلّغ العميل واترشحله مطبخ تاني', 'Customer offered another kitchen'), 'bell'); render(1); },
+  kready(e) { const o = D.orders.find(x => x.id === +e.dataset.id); o.st = 2; o.drv = o.drv || 'v1'; save(); toast(T('المندوب جاي يستلم', 'Driver on the way to pick up'), 'scooter'); render(1); },
+  kseg(e) { V.kseg = e.dataset.s; render(1); },
+  dtoggle(e) { const d = dish(e.dataset.id); d.on = d.on ? 0 : 1; save(); render(1); toast(d.on ? T('الأكلة ظاهرة للعملاء', 'Dish visible') : T('الأكلة اتخفت', 'Dish hidden'), 'plate'); },
+  editdish(e) { const d = dish(e.dataset.id); V.ed = d.id; sheet(`<h3>${N(d)}</h3><label class="field"><span>${T('سعر الفرد (ج.م)', 'Price per person (EGP)')}</span><input class="inp" id="ep" dir="ltr" inputmode="numeric" value="${d.price}"></label><label class="field"><span>${T('الكمية المتاحة النهارده', 'Portions available today')}</span><input class="inp" id="el" dir="ltr" inputmode="numeric" value="${d.left}"></label><p class="mut" style="margin-top:8px">${T('سعر الفردين والعيلة بيتحسبوا تلقائي', 'Prices for 2 and family are calculated automatically')}</p><button class="btn" style="margin-top:14px" data-a="savedish">${T('حفظ', 'Save')}</button>`); },
+  savedish() { const d = dish(V.ed); d.price = +$('#ep').value || d.price; d.left = +$('#el').value || d.left; save(); close(); render(1); toast(T('اتحفظ', 'Saved')); },
+  newdish() { sheet(`<h3>${T('أكلة جديدة', 'New dish')}</h3><button class="opt" data-a="uploadph" style="justify-content:center">${I('spark')}<b>${T('ارفعي صورة الأكلة', 'Upload a dish photo')}</b></button><label class="field"><span>${T('اسم الأكلة', 'Dish name')}</span><input class="inp" id="nn" placeholder="${T('مثلاً: كفتة داود باشا', 'e.g. Daoud Pasha kofta')}"></label><label class="field"><span>${T('سعر الفرد (ج.م)', 'Price per person (EGP)')}</span><input class="inp" id="np" dir="ltr" inputmode="numeric" placeholder="150"></label><label class="field"><span>${T('القسم', 'Category')}</span><select class="inp" id="nc">${CATS.map(c => `<option value="${c.id}">${T(c.ar, c.en)}</option>`).join('')}</select></label><button class="btn" style="margin-top:14px" data-a="adddish">${T('ضيف للمنيو', 'Add to menu')}</button>`); },
+  uploadph() { toast(T('اختاري صورة من الموبايل', 'Pick a photo from your phone'), 'spark'); },
+  adddish() { const n = ($('#nn').value || '').trim() || T('كفتة داود باشا', 'Daoud Pasha kofta'); const p = +$('#np').value || 150; const cat = $('#nc').value; const id = 'd' + (D.dishes.length + 50); D.dishes.push({ id, cook: ME_COOK, cat, ph: CATS.find(c => c.id === cat).ph, ar: n, en: n, price: p, rate: 5, n: 0, time: '45-60', kcal: 500, on: 1, left: 10, desc: { ar: 'أكلة جديدة من مطبخ ماما سعاد.', en: 'A new dish from Mama Soad kitchen.' } }); save(); close(); render(1); toast(T('الأكلة اتضافت للمنيو', 'Dish added'), 'plate'); },
+  newrecipe() { sheet(`<h3>${T('وصفة جديدة', 'New recipe')}</h3><button class="opt" data-a="uploadph" style="justify-content:center">${I('video')}<b>${T('ارفعي فيديو أو صورة', 'Upload video or photo')}</b></button><label class="field"><span>${T('اسم الوصفة', 'Recipe name')}</span><input class="inp" id="rn" placeholder="${T('مثلاً: فتة باللحمة', 'e.g. Fattah with beef')}"></label><label class="field"><span>${T('المقادير', 'Ingredients')}</span><textarea class="inp" placeholder="${T('كل مكون في سطر', 'One per line')}"></textarea></label><label class="field"><span>${T('طريقة التحضير', 'Method')}</span><textarea class="inp" placeholder="${T('كل خطوة في سطر', 'One step per line')}"></textarea></label><button class="btn" style="margin-top:14px" data-a="addrecipe">${T('ابعتي للمراجعة', 'Send for review')}</button>`); },
+  addrecipe() { const n = ($('#rn').value || '').trim() || T('فتة باللحمة', 'Fattah with beef'); D.recipes.push({ id: 'r' + (D.recipes.length + 20), ph: 'meat', ar: n, en: n, cat: 'lunch', time: 60, lvl: 2, serv: 4, kcal: 700, by: ME_COOK, likes: 0, ok: 0, ing: [['meat', 'لحمة', 'Beef', 500, 'جرام', 'g']], steps: [['اسلقي اللحمة.', 'Boil the beef.', 45]] }); save(); close(); render(1); toast(T('الوصفة اتبعتت للمراجعة', 'Sent for review'), 'book'); },
+  withdraw() { sheet(`<h3>${T('اسحب أرباحك', 'Withdraw')}</h3><p class="mut">${T('المتاح', 'Available')} ${M(D.kBalance)}</p>${[['phone', 'فودافون كاش', 'Vodafone Cash'], ['money', 'إنستاباي', 'InstaPay'], ['card', 'حساب بنكي', 'Bank account']].map((x, i) => `<button class="opt ${i ? '' : 'on'}">${I(x[0])}<b>${T(x[1], x[2])}</b><i class="rd"></i></button>`).join('')}<button class="btn" style="margin-top:14px" data-a="wdgo">${T('اطلب التحويل', 'Request payout')}</button>`); },
+  wdgo() { D.kBalance = 0; save(); close(); render(1); toast(T('طلب التحويل اتبعت، هيوصلك خلال 24 ساعة', 'Payout requested, arrives within 24h'), 'money'); },
+  /* driver */
+  donline() { D.online = !D.online; save(); render(1); },
+  daccept() { D.dJob.stage = 1; save(); toast(T('قبلت الرحلة، روح للمطبخ', 'Accepted, head to the kitchen'), 'scooter'); render(1); },
+  dreject() { D.dJob = null; save(); render(1); },
+  dnext() { const j = D.dJob; j.stage++; const o = D.orders.find(x => x.id === j.id); if (o) o.st = Math.min(4, j.stage === 2 ? 2 : j.stage === 3 ? 3 : 4); if (j.stage >= 4) { D.trips++; D.earnToday += 35; D.dJob = null; toast(T('الطلب اتسلم! +35 ج.م', 'Delivered! +35 EGP'), 'money'); } save(); render(1); },
+  dnew() { const o = D.orders.find(x => x.st < 3 && x.id !== 1088) || D.orders[0]; D.dJob = { id: o.id, stage: 0 }; D.online = true; save(); render(1); },
+  /* admin */
+  aost(e) { V.aost = e.dataset.s; render(1); },
+  assign(e) { V.asg = +e.dataset.id; sheet(`<h3>${T('اختار مندوب', 'Choose a driver')}</h3>${D.drivers.filter(v => v.on).map(v => `<button class="opt" data-a="asgo" data-v="${v.id}"><img class="av" src="${P('driver')}" alt=""><div><b>${N(v)}</b><small>${nb(v.trips)} ${T('رحلة', 'trips')} · ★ ${nb(v.rate)}</small></div><i class="rd"></i></button>`).join('')}`); },
+  asgo(e) { const o = D.orders.find(x => x.id === V.asg); o.drv = e.dataset.v; save(); close(); render(1); toast(T('اتعين المندوب', 'Driver assigned'), 'scooter'); },
+  cok(e) { const c = cook(e.dataset.id); c.ok = 1; c.cert = 1; c.open = 1; c.rate = 5; save(); render(1); toast(T('المطبخ اتفعل', 'Kitchen approved'), 'check'); },
+  crej(e) { D.cooks = D.cooks.filter(c => c.id !== e.dataset.id); save(); render(1); toast(T('اترفض الطلب', 'Rejected'), 'lock'); },
+  copen(e) { const c = cook(e.dataset.id); c.open = c.open ? 0 : 1; save(); render(1); },
+  rok(e) { const r = rcp(e.dataset.id); r.ok = 1; save(); render(1); toast(T('الوصفة اتنشرت', 'Recipe published'), 'book'); },
+  rrej(e) { D.recipes = D.recipes.filter(r => r.id !== e.dataset.id); save(); render(1); toast(T('الوصفة اتخفت', 'Recipe hidden'), 'lock'); },
+  comm(e) { D.commission = Math.max(5, Math.min(30, D.commission + +e.dataset.d)); save(); render(1); },
+  fee(e) { D.baseFee = Math.max(0, D.baseFee + +e.dataset.d); save(); render(1); },
+  paytog(e) { const p = e.dataset.p; D.payOn[p] = !D.payOn[p]; if (!Object.values(D.payOn).some(Boolean)) D.payOn.cash = true; save(); render(1); },
+  ctog(e) { const c = D.coupons[+e.dataset.i]; c.on = !c.on; save(); render(1); },
+  newcoupon() { sheet(`<h3>${T('كوبون جديد', 'New coupon')}</h3><label class="field"><span>${T('الكود', 'Code')}</span><input class="inp" id="cc" dir="ltr" placeholder="RAMADAN25"></label><label class="field"><span>${T('الخصم %', 'Discount %')}</span><input class="inp" id="cv" dir="ltr" inputmode="numeric" placeholder="25"></label><button class="btn" style="margin-top:14px" data-a="addcoupon">${T('إضافة', 'Add')}</button>`); },
+  addcoupon() { const c = ($('#cc').value || 'RAMADAN25').toUpperCase(), v = +$('#cv').value || 25; D.coupons.push({ code: c, ar: `خصم ${v}%`, en: `${v}% off`, used: 0, on: true }); save(); close(); render(1); toast(T('الكوبون اتضاف', 'Coupon added'), 'gift'); },
+  push() { sheet(`<h3>${T('إشعار لكل العملاء', 'Notify all customers')}</h3><label class="field"><span>${T('الرسالة', 'Message')}</span><textarea class="inp">${T('النهارده خصم 20% على كل المحاشي!', '20% off all stuffed dishes today!')}</textarea></label><button class="btn" style="margin-top:14px" data-a="pushgo">${T('ابعت الإشعار', 'Send')}</button>`); },
+  pushgo() { close(); toast(T(`الإشعار اتبعت لـ 12,480 عميل`, 'Sent to 12,480 customers'), 'mega'); },
+  custs() { sheet(`<h3>${T('العملاء', 'Customers')}</h3><div class="card list" style="margin-top:10px">${D.customers.map(c => `<div class="li"><img class="av" src="${P('me')}" alt=""><div style="flex:1"><b>${N(c)}</b><div class="mut"><bdi dir="ltr">${c.ph}</bdi> · ${c.area}</div></div><div style="text-align:end"><b>${M(c.spent)}</b><div class="mut">${nb(c.orders)} ${T('طلب', 'orders')}</div></div></div>`).join('')}</div>`); },
+  cats() { sheet(`<h3>${T('الأقسام', 'Categories')}</h3><div class="cats" style="margin-top:12px">${CATS.map(c => `<div class="cat"><div class="ph"><img src="${P(c.ph)}" alt=""></div>${T(c.ar, c.en)}</div>`).join('')}</div><button class="btn line" style="margin-top:14px" data-a="close">+ ${T('قسم جديد', 'New category')}</button>`); }
+};
+function sendChat(t) {
+  D.msgs.push({ me: 1, t: t.replace(/</g, '&lt;') }); V.typing = 1; save(); render(1);
+  setTimeout(() => { V.typing = 0; D.msgs.push({ me: 0, t: botReply(t) }); save(); render(1); }, 900);
+}
+
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-a]'); if (!el) return;
+  const a = el.dataset.a; if (!A[a]) return;
+  if (['fav', 'favr', 'reorder', 'rate'].includes(a)) e.stopPropagation();
+  e.preventDefault(); A[a](el);
+}, true);
+document.addEventListener('input', e => {
+  if (e.target.id === 'q') { V.q = e.target.value; const r = $('#sres'); if (r) r.innerHTML = searchRes(); }
+  if (e.target.dataset.otp && e.target.value) { const n = e.target.nextElementSibling; n && n.focus(); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'chatIn') A.chat(); });
+render();
+
+window.AKL = { reset() { localStorage.removeItem(KEY); location.reload(); } };
+</script></body></html>
